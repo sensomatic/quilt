@@ -11,9 +11,11 @@ const originalLink = document.querySelector("#original-link");
 const previous = document.querySelector("#previous");
 const next = document.querySelector("#next");
 
-const squares = Array.from({ length: 104 }, (_, index) => {
-  const row = Math.floor(index / 13) + 1;
-  const column = index % 13 + 1;
+const rowCount = 8;
+const columnCount = 25;
+const squares = Array.from({ length: rowCount * columnCount }, (_, index) => {
+  const row = Math.floor(index / columnCount) + 1;
+  const column = index % columnCount + 1;
   const id = `row-${String(row).padStart(2, "0")}_column-${String(column).padStart(2, "0")}`;
   const metadata = squareMetadata[id] || {};
   return {
@@ -60,7 +62,7 @@ function renderGallery() {
   }
   count.textContent = query
     ? `${visibleSquares.length} ${visibleSquares.length === 1 ? "square" : "squares"} found`
-    : `${squares.length} squares · 8 rows × 13 columns`;
+    : `${squares.length} squares · ${rowCount} rows × ${columnCount} columns`;
   empty.hidden = visibleSquares.length !== 0;
 }
 
