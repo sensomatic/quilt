@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f0e7">
+  <meta name="description" content="Explore the squares and stories in Irene's quilt.">
+  <title>Irene's Quilt</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23dce5d8'/%3E%3Cpath d='M4 4h11v11H4zm13 0h11v11H17zM4 17h11v11H4zm13 0h11v11H17z' fill='%23697e68'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script src="metadata.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">A patchwork of memories</p>
+      <h1>Irene's Quilt</h1>
+      <p class="intro">Every square holds a little piece of a bigger story. Explore the quilt, one stitch at a time.</p>
+      <a class="explore-link" href="#quilt">Explore the quilt <span aria-hidden="true">↓</span></a>
+    </div>
+  </header>
+
+  <main id="quilt" class="content">
+    <section aria-labelledby="gallery-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">The collection</p>
+          <h2 id="gallery-title">A closer look</h2>
+          <p>Choose a square to see it up close and discover its story.</p>
+        </div>
+        <div class="search-wrap">
+          <label for="search">Search the quilt</label>
+          <input id="search" type="search" placeholder="Try a name or a story…" autocomplete="off">
+        </div>
+      </div>
+      <div class="gallery-info">
+        <p id="result-count" role="status" aria-live="polite"></p>
+        <p class="scroll-hint">Scroll sideways to explore the quilt <span aria-hidden="true">→</span></p>
+      </div>
+      <div class="quilt-scroll" tabindex="0" aria-label="Quilt gallery, scroll sideways to see all squares">
+        <div id="gallery" class="quilt-grid"></div>
+      </div>
+      <p id="empty" class="empty" hidden>No squares found. Try another name or word.</p>
+    </section>
+  </main>
+
+  <footer><span>Irene's Quilt</span><span>Made to remember, made to share.</span></footer>
+
+  <dialog id="square-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-inner">
+      <button class="close" type="button" aria-label="Close square details">×</button>
+      <div class="dialog-image"><img id="detail-image" alt=""></div>
+      <div class="dialog-copy">
+        <p class="eyebrow" id="detail-position"></p>
+        <h2 id="dialog-title"></h2>
+        <p id="detail-description"></p>
+        <a id="original-link" target="_blank" rel="noopener">View original image <span aria-hidden="true">↗</span></a>
+        <div class="dialog-navigation">
+          <button id="previous" type="button">← Previous</button>
+          <button id="next" type="button">Next →</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
