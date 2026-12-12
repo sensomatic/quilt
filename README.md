@@ -3,7 +3,7 @@
 
 [![Board Status](https://dev.azure.com/acmeofentity/f6a9a146-1244-45d2-8421-c4433fc4efe2/32d13ce2-4f61-416c-aa80-cfdf81ea5714/_apis/work/boardbadge/95bb75a9-7ec9-4cec-8977-7dec560ee5bc)](https://dev.azure.com/acmeofentity/f6a9a146-1244-45d2-8421-c4433fc4efe2/_boards/board/t/32d13ce2-4f61-416c-aa80-cfdf81ea5714/Microsoft.RequirementCategory)
 
-A static gallery of 272 quilt squares. The gallery preserves their 8-by-34 arrangement; select a square to view it and its story. Search matches titles, descriptions, keywords and square positions.
+A static gallery of 1,632 quilt squares. The gallery preserves their 48-by-34 arrangement; squares cropped from overlapping photographs use approximate seam boundaries. Select a square to view it and its story. Search matches titles, descriptions, keywords and square positions.
 
 ## Adding a story
 
