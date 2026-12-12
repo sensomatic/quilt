@@ -19,9 +19,9 @@ input { width: 100%; padding: 14px 15px; border: 1px solid #d5d9cd; border-radiu
 input:focus-visible, button:focus-visible, a:focus-visible, .quilt-scroll:focus-visible { outline: 3px solid #607c60; outline-offset: 3px; }
 .gallery-info { display: flex; justify-content: space-between; gap: 16px; margin: 36px 0 14px; color: #7a8074; font: 12px Arial, sans-serif; letter-spacing: .03em; }
 .gallery-info p { margin: 0; }
-.scroll-hint { display: none; }
+.scroll-hint { display: block; }
 .quilt-scroll { overflow-x: auto; padding: 3px; }
-.quilt-grid { display: grid; grid-template-columns: repeat(33, minmax(0, 1fr)); gap: 3px; }
+.quilt-grid { display: grid; grid-template-columns: repeat(33, minmax(0, 1fr)); gap: 3px; min-width: 2040px; }
 .quilt-grid.filtered { grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); min-width: 0; }
 .square { display: block; padding: 0; border: 0; background: #e2d9c9; cursor: pointer; overflow: hidden; }
 .square img { display: block; width: 100%; height: auto; aspect-ratio: 230 / 270; object-fit: cover; transition: transform .2s ease, opacity .2s ease; }
@@ -41,8 +41,6 @@ dialog::backdrop { background: #202820b8; }
 .dialog-navigation button { border: 0; padding: 6px 0; background: none; color: #405b43; font: 700 12px Arial, sans-serif; cursor: pointer; }
 .dialog-navigation button:disabled { color: #afb6aa; cursor: default; }
 @media (max-width: 800px) {
-  .scroll-hint { display: block; }
-  .quilt-grid { min-width: 1980px; }
   .section-heading { align-items: start; flex-direction: column; }
   .search-wrap { width: 100%; }
 }
