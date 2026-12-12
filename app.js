@@ -11,7 +11,7 @@ const originalLink = document.querySelector("#original-link");
 const previous = document.querySelector("#previous");
 const next = document.querySelector("#next");
 
-const rowCount = 8;
+const rowCount = 48;
 const columnCount = 34;
 const squares = Array.from({ length: rowCount * columnCount }, (_, index) => {
   const row = Math.floor(index / columnCount) + 1;
