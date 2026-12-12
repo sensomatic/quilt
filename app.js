@@ -16,7 +16,7 @@ const columnCount = 34;
 const squares = Array.from({ length: rowCount * columnCount }, (_, index) => {
   const row = Math.floor(index / columnCount) + 1;
   const column = index % columnCount + 1;
-  const id = `row-${String(row).padStart(2, "0")}_column-${String(column).padStart(2, "0")}`;
+  const id = `row-${String(row).padStart(2, "0")}-column-${String(column).padStart(2, "0")}`;
   const metadata = squareMetadata[id] || {};
   return {
     id,
