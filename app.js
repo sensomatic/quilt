@@ -12,7 +12,7 @@ const previous = document.querySelector("#previous");
 const next = document.querySelector("#next");
 
 const rowCount = 8;
-const columnCount = 33;
+const columnCount = 34;
 const squares = Array.from({ length: rowCount * columnCount }, (_, index) => {
   const row = Math.floor(index / columnCount) + 1;
   const column = index % columnCount + 1;
