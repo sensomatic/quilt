@@ -1,6 +1,6 @@
 # Irene's Quilt
 
-A static gallery of 200 quilt squares. The gallery preserves their 8-by-25 arrangement; select a square to view it and its story. Search matches titles, descriptions, keywords and square positions.
+A static gallery of 264 quilt squares. The gallery preserves their 8-by-33 arrangement; select a square to view it and its story. Search matches titles, descriptions, keywords and square positions.
 
 ## Adding a story
 
