@@ -28,6 +28,6 @@ const squareMetadata = {
   "row-05-column-18": {
     title: "Luca",
     description: "Brown cat. Likes tuna",
-    keywords: ['Brown cat', 'Tuna']
+    keywords: ['Brown cat', 'Tuna', 'Added by Eva']
   }
 };
