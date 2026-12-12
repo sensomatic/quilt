@@ -21,7 +21,7 @@ input:focus-visible, button:focus-visible, a:focus-visible, .quilt-scroll:focus-
 .gallery-info p { margin: 0; }
 .scroll-hint { display: block; }
 .quilt-scroll { overflow-x: auto; padding: 3px; }
-.quilt-grid { display: grid; grid-template-columns: repeat(33, minmax(0, 1fr)); gap: 3px; min-width: 2040px; }
+.quilt-grid { display: grid; grid-template-columns: repeat(34, minmax(0, 1fr)); gap: 3px; min-width: 2040px; }
 .quilt-grid.filtered { grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); min-width: 0; }
 .square { display: block; padding: 0; border: 0; background: #e2d9c9; cursor: pointer; overflow: hidden; }
 .square img { display: block; width: 100%; height: auto; aspect-ratio: 230 / 270; object-fit: cover; transition: transform .2s ease, opacity .2s ease; }
