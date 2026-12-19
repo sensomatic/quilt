@@ -2,12 +2,12 @@
 const squareMetadata = {
   "row-01-column-27": {
     title: "Jonathan",
-    description: "Jonathan Smart. Son of Eva.",
+    description: "Jonathan Smart. Son of [Eva](row-17-column-20) and [David](row-10-column-29). Brother of [Judith](row-18-column-13) and [Jason](row-06-column-11).",
     keywords: ['Embroidered by Irene and Friends 1974-1976']
   },
   "row-02-column-08": {
     title: "Ruth",
-    description: "Ruth Gilbert. Wife of Will.",
+    description: "Ruth Gilbert. Wife of [William](row-12-column-16). Mother of [Peter](row-06-column-17) and [Mandy](row-12-column-18).",
     keywords: ['Embroidered by Irene and Friends 1974-1976']
   },
   "row-02-column-26": {
@@ -72,17 +72,17 @@ const squareMetadata = {
   },
   "row-06-column-11": {
     title: "Jason",
-    description: "Jason Smart. Son of Eva.",
+    description: "Jason Smart. Son of [Eva](row-17-column-20) and [David](row-10-column-29). Brother of [Judith](row-18-column-13) and [Jonathan](row-01-column-27).",
     keywords: ['Embroidered by Irene and Friends 1974-1976']
   },
   "row-06-column-15": {
     title: "Farida",
-    description: "Farida Gilbert. Wife of Peter. Mother of Ethan and Gavin.",
+    description: "Farida Gilbert. Wife of [Peter](row-06-column-17). Mother of [Ethan](row-10-column-12) and [Gavin](row-11-column-18).",
     keywords: ['Embroidered by Eva 2000']
   },
   "row-06-column-17": {
     title: "Peter Gilbert",
-    description: "Peter Gilbert. Son of Will and Ruth. Father of Ethan and Gavin.",
+    description: "Peter Gilbert. Husband of [Farida](row-06-column-15). Son of [William](row-12-column-16) and [Ruth](row-12-column-18). Father of [Ethan](row-10-column-12) and [Gavin](row-11-column-18).",
     keywords: ['Embroidered by Irene and Friends 1974-1976']
   },
   "row-06-column-21": {
@@ -121,26 +121,55 @@ const squareMetadata = {
   "row-09-column-23": { title: "Raoul" },
   "row-09-column-24": { title: "Leila" },
   "row-09-column-30": { title: "George" },
-  "row-10-column-12": { title: "Ethan" },
+  "row-10-column-12": { title: "Ethan",
+    description: "Ethan Gilbert. Son of [Farida](row-06-column-15) and [Peter](row-06-column-17). Brother of [Gavin](row-11-column-18).",
+    keywords: ['Embroidered by Eva 2000']
+  },
   "row-10-column-20": { title: "Hugh" },
-  "row-10-column-29": { title: "David" },
-  "row-11-column-18": { title: "Gavin" },
+  "row-10-column-24": { title: "Tara" },
+  "row-10-column-29": { title: "David",
+    description: "David Smart. Husband of [Eva](row-17-column-20). Father of [Judith](row-18-column-13), [Jason](row-06-column-11) and [Jonathan](row-01-column-27).",
+    keywords: ['Embroidered by Irene and Friends 1974-1976']
+  },
+  "row-11-column-18": { title: "Gavin",
+    description: "Gavin Gilbert. Son of [Farida](row-06-column-15) and [Peter](row-06-column-17). Brother of [Ethan](row-10-column-12).",
+    keywords: ['Embroidered by Eva 2000']
+  },
   "row-11-column-24": { title: "Tim" },
   "row-11-column-25": { title: "Emily" },
   "row-12-column-16": { title: "William" },
   "row-12-column-19": { title: "Rosemary" },
-  "row-12-column-27": { title: "Harry" },
-  "row-12-column-28": { title: "Awn" },
+  "row-12-column-27": { title: "Harry",
+    description: "Harry Gilbert. Son of [Irene](row-40-column-34) and [Charles](row-19-column-28). Brother of [Eva](row-17-column-20) and [William](row-12-column-16). Father of [Holly](row-15-column-25) with [Awn](row-12-column-28).",
+    keywords: ['Embroidered by Irene and Friends 1974-1976']
+  },
+  "row-12-column-28": { title: "Awn",
+    description: "Awn Gilbert. Mother of [Holly](row-15-column-25) with [Harry](row-12-column-27).",
+    keywords: ['Embroidered by Eva 2000']
+  },
   "row-13-column-21": { title: "Sue" },
-  "row-14-column-12": { title: "Zac" },
-  "row-14-column-17": { title: "Mandy" },
+  "row-14-column-12": { title: "Zac",
+    description: "Zac Ramirez (Gilbert). Son of [Mandy](row-14-column-17) and [Jesse](row-15-column-15).",
+    keywords: ['Embroidered by Eva 2000']
+  },
+  "row-14-column-17": { title: "Mandy",
+    description: "Mandy Gilbert. Daughter of [Ruth](row-12-column-18) and [William](row-12-column-16). Sister of [Peter](row-06-column-17). Mother of [Zac](row-14-column-12) with [Jessie](row-15-column-15).",
+    keywords: ['Embroidered by Irene and Friends 1974-1976']
+  },
   "row-15-column-15": { title: "Jesse" },
   "row-15-column-25": { title: "Holly" },
   "row-16-column-13": { title: "Kate" },
   "row-16-column-21": { title: "Jake" },
   "row-17-column-04": { title: "Maria" },
-  "row-17-column-20": { title: "Eva" },
+  "row-17-column-20": { title: "Eva",
+    description: "Eva Smart (Gilbert).Daughter of [Irene](row-40-column-34) and [Charles](row-19-column-28). Sister of [Harry](row-12-column-27) and [William](row-12-column-16). Mother of [Judith](row-18-column-13), [Jason](row-06-column-11) and [Jonathan](row-01-column-27) with [David](row-10-column-29)",
+    keywords: ['Embroidered by Irene and Friends 1974-1976']
+  },
   "row-17-column-25": { title: "Jo" },
+  "row-18-column-13": { title: "Judith",
+    description: "Judith Smart. Daughter of [Eva](row-17-column-20) and [David](row-10-column-29). Sister of [Jason](row-06-column-11) and [Jonathan](row-01-column-27).",
+    keywords: ['Embroidered by Irene and Friends 1974-1976']
+  },
   "row-18-column-26": { title: "Richard" },
   "row-19-column-14": { title: "Rick" },
   "row-19-column-16": { title: "Angela" },

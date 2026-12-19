@@ -3,6 +3,7 @@ const search = document.querySelector("#search");
 const count = document.querySelector("#result-count");
 const empty = document.querySelector("#empty");
 const dialog = document.querySelector("#square-dialog");
+const dialogDetails = document.querySelector(".dialog-details");
 const detailImage = document.querySelector("#detail-image");
 const detailPosition = document.querySelector("#detail-position");
 const detailTitle = document.querySelector("#dialog-title");
@@ -15,6 +16,7 @@ const next = document.querySelector("#next");
 
 const rowCount = 48;
 const columnCount = 34;
+const squareLinkPattern = /\[([^\[\]\n]+)\]\((row-\d{2}-column-\d{2})\)/g;
 const squares = Array.from({ length: rowCount * columnCount }, (_, index) => {
   const row = Math.floor(index / columnCount) + 1;
   const column = index % columnCount + 1;
@@ -28,6 +30,7 @@ const squares = Array.from({ length: rowCount * columnCount }, (_, index) => {
     title: metadata.title || `Square ${row}.${column}`,
     hasTitle: Boolean(metadata.title),
     description: metadata.description || "",
+    descriptionText: (metadata.description || "").replace(squareLinkPattern, "$1"),
     keywords: metadata.keywords || []
   };
 });
@@ -38,7 +41,7 @@ let currentIndex = 0;
 function renderGallery() {
   const query = search.value.trim().toLocaleLowerCase();
   visibleSquares = squares.filter((square) =>
-    [square.title, square.description, square.id, `row ${square.row} column ${square.column}`, ...square.keywords]
+    [square.title, square.descriptionText, square.description, square.id, `row ${square.row} column ${square.column}`, ...square.keywords]
       .some((value) => value.toLocaleLowerCase().includes(query))
   );
   gallery.classList.toggle("filtered", Boolean(query));
@@ -73,6 +76,38 @@ function getVerticalSquares() {
   return [...visibleSquares].sort((a, b) => a.column - b.column || a.row - b.row);
 }
 
+function renderDescription(description) {
+  const content = document.createDocumentFragment();
+  let end = 0;
+  for (const match of description.matchAll(squareLinkPattern)) {
+    content.append(document.createTextNode(description.slice(end, match.index)));
+    const target = squares.find((square) => square.id === match[2]);
+    if (target) {
+      const link = document.createElement("button");
+      link.type = "button";
+      link.className = "square-link";
+      link.textContent = match[1];
+      link.addEventListener("click", () => {
+        if (!visibleSquares.includes(target)) {
+          search.value = "";
+          renderGallery();
+        }
+        currentIndex = visibleSquares.indexOf(target);
+        showSquare();
+        dialogDetails.scrollTop = 0;
+        detailPosition.focus({ preventScroll: true });
+      });
+      content.append(link);
+    } else {
+      console.error(`Unknown square in description: ${match[2]}`);
+      content.append(document.createTextNode(match[0]));
+    }
+    end = match.index + match[0].length;
+  }
+  content.append(document.createTextNode(description.slice(end)));
+  detailDescription.replaceChildren(content);
+}
+
 function showSquare() {
   const square = visibleSquares[currentIndex];
   const verticalSquares = getVerticalSquares();
@@ -82,7 +117,8 @@ function showSquare() {
   detailPosition.textContent = `Row ${square.row} · Column ${square.column}`;
   detailTitle.textContent = square.hasTitle ? square.title : "";
   detailTitle.hidden = !square.hasTitle;
-  detailDescription.textContent = square.description;
+  dialog.setAttribute("aria-labelledby", square.hasTitle ? "dialog-title" : "detail-position");
+  renderDescription(square.description);
   detailDescription.hidden = !square.description;
   originalLink.href = square.image;
   previous.disabled = currentIndex === 0;
