@@ -19,4 +19,6 @@ Edit `metadata.js`. Each entry is keyed by the square's image filename without `
 
 Find a square's row and column by selecting it in the gallery. The title, description and keywords are all searchable; keywords are optional. Keep commas between entries. Squares without metadata remain visible.
 
+To link to another square within a description, write `[link text](row-06-column-17)` using the target square's image filename without `.jpg`. The link opens that square in the same dialog. If an active search excludes the target, the search is cleared.
+
 The images in `squares/` are served directly by GitHub Pages. The archive `quilt-squares-aligned.zip` contains the original, unrotated first 104 squares (columns 1–13). To preview locally, run `python3 -m http.server` in the repository and visit `http://localhost:8000/`. Publish from the root of the `main` branch in the repository's Pages settings.

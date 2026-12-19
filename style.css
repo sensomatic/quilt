@@ -37,6 +37,7 @@ dialog::backdrop { background: #202820b8; }
 .dialog-copy { display: flex; flex-direction: column; min-width: 0; min-height: 0; padding: 60px 42px; }
 .dialog-details { flex: 1; min-height: 0; overflow-y: auto; }
 .dialog-details > p:not(.eyebrow) { color: #687165; line-height: 1.7; }
+.square-link { border: 0; padding: 0; background: none; color: #405b43; font: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 .close { position: absolute; z-index: 1; top: 10px; right: 14px; border: 0; background: transparent; color: #566253; font: 32px/1 Arial, sans-serif; cursor: pointer; }
 .dialog-navigation { display: grid; gap: 12px; margin-top: 36px; }
 .dialog-navigation-row { display: flex; gap: 20px; }
