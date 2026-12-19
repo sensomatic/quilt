@@ -52,13 +52,21 @@
       <button class="close" type="button" aria-label="Close square details">×</button>
       <div class="dialog-image"><img id="detail-image" alt=""></div>
       <div class="dialog-copy">
-        <p class="eyebrow" id="detail-position"></p>
-        <h2 id="dialog-title"></h2>
-        <p id="detail-description"></p>
-        <a id="original-link" target="_blank" rel="noopener">View original image <span aria-hidden="true">↗</span></a>
+        <div class="dialog-details">
+          <p class="eyebrow" id="detail-position"></p>
+          <h2 id="dialog-title"></h2>
+          <p id="detail-description"></p>
+          <a id="original-link" target="_blank" rel="noopener">View original image <span aria-hidden="true">↗</span></a>
+        </div>
         <div class="dialog-navigation">
-          <button id="previous" type="button">← Previous</button>
-          <button id="next" type="button">Next →</button>
+          <div class="dialog-navigation-row">
+            <button id="previous" type="button">← Previous</button>
+            <button id="next" type="button">Next →</button>
+          </div>
+          <div class="dialog-navigation-row">
+            <button id="up" type="button">↑ Up</button>
+            <button id="down" type="button">↓ Down</button>
+          </div>
         </div>
       </div>
     </div>

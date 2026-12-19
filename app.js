@@ -9,6 +9,8 @@ const detailTitle = document.querySelector("#dialog-title");
 const detailDescription = document.querySelector("#detail-description");
 const originalLink = document.querySelector("#original-link");
 const previous = document.querySelector("#previous");
+const up = document.querySelector("#up");
+const down = document.querySelector("#down");
 const next = document.querySelector("#next");
 
 const rowCount = 48;
@@ -24,6 +26,7 @@ const squares = Array.from({ length: rowCount * columnCount }, (_, index) => {
     column,
     image: `squares/${id}.jpg`,
     title: metadata.title || `Square ${row}.${column}`,
+    hasTitle: Boolean(metadata.title),
     description: metadata.description || "",
     keywords: metadata.keywords || []
   };
@@ -66,16 +69,35 @@ function renderGallery() {
   empty.hidden = visibleSquares.length !== 0;
 }
 
+function getVerticalSquares() {
+  return [...visibleSquares].sort((a, b) => a.column - b.column || a.row - b.row);
+}
+
 function showSquare() {
   const square = visibleSquares[currentIndex];
+  const verticalSquares = getVerticalSquares();
+  const verticalIndex = verticalSquares.indexOf(square);
   detailImage.src = square.image;
   detailImage.alt = `${square.title}, row ${square.row}, column ${square.column}`;
   detailPosition.textContent = `Row ${square.row} · Column ${square.column}`;
-  detailTitle.textContent = square.title;
-  detailDescription.textContent = square.description || "This square's story has yet to be added.";
+  detailTitle.textContent = square.hasTitle ? square.title : "";
+  detailTitle.hidden = !square.hasTitle;
+  detailDescription.textContent = square.description;
+  detailDescription.hidden = !square.description;
   originalLink.href = square.image;
   previous.disabled = currentIndex === 0;
+  up.disabled = verticalIndex === 0;
+  down.disabled = verticalIndex === verticalSquares.length - 1;
   next.disabled = currentIndex === visibleSquares.length - 1;
+}
+
+function moveVertically(direction) {
+  const verticalSquares = getVerticalSquares();
+  const verticalIndex = verticalSquares.indexOf(visibleSquares[currentIndex]);
+  const target = verticalSquares[verticalIndex + direction];
+  if (!target) return;
+  currentIndex = visibleSquares.indexOf(target);
+  showSquare();
 }
 
 search.addEventListener("input", renderGallery);
@@ -84,6 +106,8 @@ previous.addEventListener("click", () => {
   currentIndex--;
   showSquare();
 });
+up.addEventListener("click", () => moveVertically(-1));
+down.addEventListener("click", () => moveVertically(1));
 next.addEventListener("click", () => {
   currentIndex++;
   showSquare();
