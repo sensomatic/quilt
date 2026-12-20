@@ -147,7 +147,9 @@ const squareMetadata = {
     description: "Awn Gilbert. Mother of [Holly](row-15-column-25) with [Harry](row-12-column-27).",
     keywords: ['Embroidered by Eva 2000']
   },
-  "row-13-column-21": { title: "Sue" },
+  "row-13-column-21": { title: "Sue",
+    description: "Sue Banks (Davies). Daughter of [Bill](row-12-column-16) and [Anne](row-12-column-19). Sister of [Jenny](row-13-column-22), [Rosemary](row-12-column-19) and [Hugh](row-10-column-20). Mother of [Emily](row-11-column-25) and [Tim](row-11-column-24) with [Jonathan].",
+  },
   "row-14-column-12": { title: "Zac",
     description: "Zac Ramirez (Gilbert). Son of [Mandy](row-14-column-17) and [Jesse](row-15-column-15).",
     keywords: ['Embroidered by Eva 2000']
@@ -167,7 +169,7 @@ const squareMetadata = {
   },
   "row-17-column-25": { title: "Jo" },
   "row-18-column-13": { title: "Judith",
-    description: "Judith Smart. Daughter of [Eva](row-17-column-20) and [David](row-10-column-29). Sister of [Jason](row-06-column-11) and [Jonathan](row-01-column-27).",
+    description: "Judith Smart. Partner of [Len](row-20-column-12). Daughter of [Eva](row-17-column-20) and [David](row-10-column-29). Sister of [Jason](row-06-column-11) and [Jonathan](row-01-column-27).",
     keywords: ['Embroidered by Irene and Friends 1974-1976']
   },
   "row-18-column-26": { title: "Richard" },
@@ -176,6 +178,10 @@ const squareMetadata = {
   "row-19-column-26": { title: "Alice" },
   "row-19-column-28": { title: "Charles" },
   "row-20-column-08": { title: "Hilla" },
+  "row-20-column-12": { title: "Len",
+    description: "Len. Partner of [Judith](row-18-column-13).",
+    keywords: ['Embroidered by Eva 2000']
+  },
   "row-21-column-22": { title: "Jenny" },
   "row-22-column-08": { title: "Barb" },
   "row-25-column-05": { title: "Judith" },
@@ -187,7 +193,7 @@ const squareMetadata = {
   "row-29-column-14": { title: "Horning" },
   "row-29-column-30": { title: "Amy" },
   "row-30-column-08": { title: "Brian" },
-  "row-30-column-26": { title: "Tim" },
+  "row-30-column-26": { title: "Ann" },
   "row-31-column-15": { title: "Vicky" },
   "row-31-column-19": { title: "Roger" },
   "row-33-column-12": { title: "George" },
@@ -195,19 +201,50 @@ const squareMetadata = {
   "row-35-column-20": { title: "Ben" },
   "row-37-column-10": {
     title: "Luca",
-    description: "Brown cat. Likes tuna",
-    keywords: ['Brown cat', 'Tuna', 'Added by Eva']
+    description: "Brown cat of [Eva](row-17-column-20). Likes tuna",
+    keywords: ['Brown cat', 'Tuna', 'Added by Eva 2000']
   },
-  "row-39-column-02": { title: "Alison" },
-  "row-39-column-12": { title: "Kim" },
-  "row-39-column-16": { title: "Colin" },
+  "row-39-column-02": { title: "Alison",
+    description: "Alison Goodall. See her [Music](row-40-column-03).",
+    keywords: ['Added by Irene and Friends 1974-1976']
+  },
+  "row-39-column-12": { title: "Kim",
+    description: "Kim Allen. Friend of [Eva](row-17-column-20) since 1981!",
+    keywords: ['Added by Eva 2000']
+  },
+  "row-39-column-16": { title: "Colin",
+    description: "Colin Gilbert. Cousin of [Eva](row-17-column-20).",
+    keywords: ['Added by Eva 2000']
+  },
+  "row-40-column-03": {title: "Music of Alison",
+    description: "Music of [Alison](row-39-column-02).",
+    keywords: ['Added by Irene and Friends 1974-1976']
+  },
   "row-40-column-11": { title: "Loz" },
-  "row-40-column-14": { title: "Joan" },
-  "row-40-column-22": { title: "Gladys" },
-  "row-40-column-23": { title: "Bill" },
+  "row-40-column-14": { title: "Joan",
+    description: "Joan Hird. Cousin of [Eva](row-17-column-20).",
+    keywords: ['Added by Eva 2000']
+  },
+  "row-40-column-22": { title: "Gladys",
+    description: "Gladys Gilbert. Wife of [Bill](row-40-column-23).",
+    keywords: ['Added by Irene and Friends 1974-1976']
+  },
+  "row-40-column-23": { title: "Bill",
+    description: "Bill Gilbert. Brother of [Charles](row-19-column-28). Husband of [Gladys](row-40-column-22). Brother in law of [Irene](row-40-column-34).",
+    keywords: ['Added by Irene and Friends 1974-1976']
+  },
   "row-40-column-34": { title: "Irene Gilbert" },
-  "row-41-column-04": { title: "Eva" },
-  "row-43-column-14": { title: "Stocky" },
+  "row-41-column-04": { title: "Eva",
+    description: "Eva Goodall",
+    keywords: ['Added by Irene and Friends 1974-1976']
+  },
+  "row-42-column-05": { title: "Rothes",
+    description: "Rothes Goodall.",
+    keywords: ['Added by Irene and Friends 1974-1976']
+  },
+  "row-43-column-14": { title: "Stocky",
+    description: "Midge Braddock. ",
+  },
   "row-43-column-24": { title: "Muriel" },
   "row-44-column-17": { title: "Richard" },
   "row-46-column-19": { title: "Ann" },
