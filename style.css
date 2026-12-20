@@ -15,7 +15,11 @@ h1 { margin-bottom: 20px; font-size: clamp(54px, 8vw, 104px); line-height: 1; fo
 .section-heading > div > p:last-child { color: #73776c; line-height: 1.5; margin-bottom: 0; }
 .search-wrap { width: min(100%, 300px); flex-shrink: 0; }
 label { display: block; margin-bottom: 9px; font: 700 11px Arial, sans-serif; letter-spacing: .11em; text-transform: uppercase; color: #687368; }
-input { width: 100%; padding: 14px 15px; border: 1px solid #d5d9cd; border-radius: 2px; background: #fffefa; color: #333a31; font: 15px Georgia, serif; }
+input[type="search"] { width: 100%; padding: 14px 15px; border: 1px solid #d5d9cd; border-radius: 2px; background: #fffefa; color: #333a31; font: 15px Georgia, serif; }
+.search-fields { display: flex; flex-wrap: wrap; gap: 8px 14px; margin: 12px 0 0; padding: 0; border: 0; }
+.search-fields legend { margin-bottom: 8px; color: #687368; font: 700 11px Arial, sans-serif; letter-spacing: .11em; text-transform: uppercase; }
+.search-fields label { display: flex; align-items: center; gap: 5px; margin: 0; font: 13px Arial, sans-serif; letter-spacing: normal; text-transform: none; }
+.search-fields input { margin: 0; }
 input:focus-visible, button:focus-visible, a:focus-visible, .quilt-scroll:focus-visible { outline: 3px solid #607c60; outline-offset: 3px; }
 .gallery-info { display: flex; justify-content: space-between; gap: 16px; margin: 36px 0 14px; color: #7a8074; font: 12px Arial, sans-serif; letter-spacing: .03em; }
 .gallery-info p { margin: 0; }
@@ -37,6 +41,7 @@ dialog::backdrop { background: #202820b8; }
 .dialog-copy { display: flex; flex-direction: column; min-width: 0; min-height: 0; padding: 60px 42px; }
 .dialog-details { flex: 1; min-height: 0; overflow-y: auto; }
 .dialog-details > p:not(.eyebrow) { color: #687165; line-height: 1.7; }
+#detail-keywords { font: 12px/1.5 Arial, sans-serif; }
 .square-link { border: 0; padding: 0; background: none; color: #405b43; font: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 .close { position: absolute; z-index: 1; top: 10px; right: 14px; border: 0; background: transparent; color: #566253; font: 32px/1 Arial, sans-serif; cursor: pointer; }
 .dialog-navigation { display: grid; gap: 12px; margin-top: 36px; }
