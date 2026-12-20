@@ -1,5 +1,7 @@
 const gallery = document.querySelector("#gallery");
 const search = document.querySelector("#search");
+const searchFields = document.querySelector(".search-fields");
+const keywordSuggestions = document.querySelector("#keyword-suggestions");
 const count = document.querySelector("#result-count");
 const empty = document.querySelector("#empty");
 const dialog = document.querySelector("#square-dialog");
@@ -8,6 +10,7 @@ const detailImage = document.querySelector("#detail-image");
 const detailPosition = document.querySelector("#detail-position");
 const detailTitle = document.querySelector("#dialog-title");
 const detailDescription = document.querySelector("#detail-description");
+const detailKeywords = document.querySelector("#detail-keywords");
 const originalLink = document.querySelector("#original-link");
 const previous = document.querySelector("#previous");
 const up = document.querySelector("#up");
@@ -38,12 +41,25 @@ const squares = Array.from({ length: rowCount * columnCount }, (_, index) => {
 let visibleSquares = squares;
 let currentIndex = 0;
 
+const keywords = [...new Set(squares.flatMap((square) => square.keywords))].sort((a, b) => a.localeCompare(b));
+for (const keyword of keywords) {
+  const option = document.createElement("option");
+  option.value = keyword;
+  keywordSuggestions.append(option);
+}
+
 function renderGallery() {
   const query = search.value.trim().toLocaleLowerCase();
-  visibleSquares = squares.filter((square) =>
-    [square.title, square.descriptionText, square.description, square.id, `row ${square.row} column ${square.column}`, ...square.keywords]
-      .some((value) => value.toLocaleLowerCase().includes(query))
-  );
+  const field = searchFields.querySelector("input:checked").value;
+  visibleSquares = squares.filter((square) => {
+    if (!query) return true;
+    const values = field === "title"
+      ? (square.hasTitle ? [square.title] : [])
+      : field === "keywords"
+        ? square.keywords
+        : [square.title, square.descriptionText, square.description, square.id, `row ${square.row} column ${square.column}`, ...square.keywords];
+    return values.some((value) => value.toLocaleLowerCase().includes(query));
+  });
   gallery.classList.toggle("filtered", Boolean(query));
   gallery.replaceChildren();
 
@@ -120,6 +136,8 @@ function showSquare() {
   dialog.setAttribute("aria-labelledby", square.hasTitle ? "dialog-title" : "detail-position");
   renderDescription(square.description);
   detailDescription.hidden = !square.description;
+  detailKeywords.textContent = square.keywords.join(" · ");
+  detailKeywords.hidden = square.keywords.length === 0;
   originalLink.href = square.image;
   previous.disabled = currentIndex === 0;
   up.disabled = verticalIndex === 0;
@@ -136,7 +154,17 @@ function moveVertically(direction) {
   showSquare();
 }
 
+function updateSearchField() {
+  if (searchFields.querySelector("input:checked").value === "keywords") {
+    search.setAttribute("list", "keyword-suggestions");
+  } else {
+    search.removeAttribute("list");
+  }
+  renderGallery();
+}
+
 search.addEventListener("input", renderGallery);
+searchFields.addEventListener("change", updateSearchField);
 document.querySelector(".close").addEventListener("click", () => dialog.close());
 previous.addEventListener("click", () => {
   currentIndex--;
@@ -152,4 +180,4 @@ dialog.addEventListener("click", (event) => {
   if (event.target === dialog) dialog.close();
 });
 
-renderGallery();
+updateSearchField();

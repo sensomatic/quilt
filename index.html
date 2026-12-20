@@ -31,7 +31,14 @@
         </div>
         <div class="search-wrap">
           <label for="search">Search the quilt</label>
-          <input id="search" type="search" placeholder="Try a name or a story…" autocomplete="off">
+          <input id="search" type="search" placeholder="Search the quilt" autocomplete="off">
+          <datalist id="keyword-suggestions"></datalist>
+          <fieldset class="search-fields">
+            <legend>Search in</legend>
+            <label><input type="radio" name="search-field" value="title" checked> Title only</label>
+            <label><input type="radio" name="search-field" value="keywords"> Keywords</label>
+            <label><input type="radio" name="search-field" value="all"> All fields</label>
+          </fieldset>
         </div>
       </div>
       <div class="gallery-info">
@@ -56,6 +63,7 @@
           <p class="eyebrow" id="detail-position" tabindex="-1"></p>
           <h2 id="dialog-title"></h2>
           <p id="detail-description"></p>
+          <p id="detail-keywords" hidden></p>
           <a id="original-link" target="_blank" rel="noopener">View original image <span aria-hidden="true">↗</span></a>
         </div>
         <div class="dialog-navigation">
