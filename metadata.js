@@ -82,7 +82,7 @@ const squareMetadata = {
   },
   "row-06-column-17": {
     title: "Peter Gilbert",
-    description: "Peter Gilbert. Husband of [Farida](row-06-column-15). Son of [William](row-12-column-16) and [Ruth](row-12-column-18). Father of [Ethan](row-10-column-12) and [Gavin](row-11-column-18).",
+    description: "Peter Gilbert. Husband of [Farida](row-06-column-15). Son of [William](row-12-column-16) and [Ruth](row-02-column-08). Father of [Ethan](row-10-column-12) and [Gavin](row-11-column-18).",
     keywords: ['Embroidered by Irene and Friends 1974-1976']
   },
   "row-06-column-21": {
@@ -137,7 +137,9 @@ const squareMetadata = {
   },
   "row-11-column-24": { title: "Tim" },
   "row-11-column-25": { title: "Emily" },
-  "row-12-column-16": { title: "William" },
+  "row-12-column-16": { title: "William",
+    description: "William Gilbert. Son of [Irene](row-40-column-34) and [Charles](row-19-column-28). Brother of [Eva](row-17-column-20) and [Harry](row-12-column-27). Husband of [Ruth](row-02-column-08). Father of [Mandy](row-14-column-17) and [Peter](row-06-column-17).",
+  },
   "row-12-column-19": { title: "Rosemary" },
   "row-12-column-27": { title: "Harry",
     description: "Harry Gilbert. Son of [Irene](row-40-column-34) and [Charles](row-19-column-28). Brother of [Eva](row-17-column-20) and [William](row-12-column-16). Father of [Holly](row-15-column-25) with [Awn](row-12-column-28).",
@@ -155,7 +157,7 @@ const squareMetadata = {
     keywords: ['Embroidered by Eva 2000']
   },
   "row-14-column-17": { title: "Mandy",
-    description: "Mandy Gilbert. Daughter of [Ruth](row-12-column-18) and [William](row-12-column-16). Sister of [Peter](row-06-column-17). Mother of [Zac](row-14-column-12) with [Jessie](row-15-column-15).",
+    description: "Mandy Gilbert. Daughter of [Ruth](row-02-column-08) and [William](row-12-column-16). Sister of [Peter](row-06-column-17). Mother of [Zac](row-14-column-12) with [Jessie](row-15-column-15).",
     keywords: ['Embroidered by Irene and Friends 1974-1976']
   },
   "row-15-column-15": { title: "Jesse" },
