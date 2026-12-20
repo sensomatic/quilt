@@ -179,7 +179,7 @@ const squareMetadata = {
   "row-19-column-28": { title: "Charles" },
   "row-20-column-08": { title: "Hilla" },
   "row-20-column-12": { title: "Len",
-    description: "Len. Partner of [Judith](row-18-column-13).",
+    description: "Len Holsgrove. Partner of [Judith](row-18-column-13).",
     keywords: ['Embroidered by Eva 2000']
   },
   "row-21-column-22": { title: "Jenny" },
