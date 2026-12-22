@@ -4,6 +4,9 @@ const searchFields = document.querySelector(".search-fields");
 const keywordSuggestions = document.querySelector("#keyword-suggestions");
 const count = document.querySelector("#result-count");
 const empty = document.querySelector("#empty");
+const mapSection = document.querySelector("#map-section");
+const quiltMap = document.querySelector("#quilt-map");
+const mapSizeToggle = document.querySelector("#map-size-toggle");
 const dialog = document.querySelector("#square-dialog");
 const dialogDetails = document.querySelector(".dialog-details");
 const detailImage = document.querySelector("#detail-image");
@@ -40,6 +43,57 @@ const squares = Array.from({ length: rowCount * columnCount }, (_, index) => {
 
 const verticalSquares = [...squares].sort((a, b) => a.column - b.column || a.row - b.row);
 let currentIndex = 0;
+let focusedMapIndex = 0;
+
+const resultColors = [];
+// Permute a 16-level RGB palette and exclude colors too close to gray.
+for (let index = 0; index < 4096 && resultColors.length < squares.length; index++) {
+  const value = ((index + 1) * 2377) % 4096;
+  const red = 32 + Math.floor(value / 256) * 12;
+  const green = 32 + Math.floor(value / 16) % 16 * 12;
+  const blue = 32 + value % 16 * 12;
+  if (Math.max(red, green, blue) - Math.min(red, green, blue) >= 72) {
+    resultColors.push(`rgb(${red}, ${green}, ${blue})`);
+  }
+}
+if (resultColors.length < squares.length) throw new Error("Not enough distinct search result colors");
+
+const mapDots = squares.map((square, index) => {
+  const dot = document.createElement("button");
+  dot.type = "button";
+  dot.className = "map-dot";
+  dot.tabIndex = index === 0 ? 0 : -1;
+  dot.addEventListener("click", () => {
+    setMapFocus(index);
+    openSquare(square);
+  });
+  return dot;
+});
+quiltMap.append(...mapDots);
+
+mapSizeToggle.addEventListener("click", () => {
+  const enlarged = quiltMap.classList.toggle("enlarged");
+  mapSizeToggle.setAttribute("aria-pressed", String(enlarged));
+  mapSizeToggle.textContent = enlarged ? "Shrink map" : "Enlarge map";
+});
+
+function setMapFocus(index) {
+  mapDots[focusedMapIndex].tabIndex = -1;
+  focusedMapIndex = index;
+  mapDots[index].tabIndex = 0;
+}
+
+quiltMap.addEventListener("keydown", (event) => {
+  let target = focusedMapIndex;
+  if (event.key === "ArrowLeft" && target % columnCount > 0) target--;
+  else if (event.key === "ArrowRight" && target % columnCount < columnCount - 1) target++;
+  else if (event.key === "ArrowUp" && target >= columnCount) target -= columnCount;
+  else if (event.key === "ArrowDown" && target < squares.length - columnCount) target += columnCount;
+  else return;
+  event.preventDefault();
+  setMapFocus(target);
+  mapDots[target].focus();
+});
 
 const keywords = [...new Set(squares.flatMap((square) => square.keywords))].sort((a, b) => a.localeCompare(b));
 for (const keyword of keywords) {
@@ -62,11 +116,13 @@ function renderGallery() {
   });
   gallery.classList.toggle("filtered", Boolean(query));
   gallery.replaceChildren();
+  const colors = new Map(visibleSquares.map((square, index) => [square, resultColors[index]]));
 
   for (const square of visibleSquares) {
     const button = document.createElement("button");
     button.type = "button";
     button.className = "square";
+    if (query) button.style.setProperty("--result-color", colors.get(square));
     button.setAttribute("aria-label", `${square.title}, row ${square.row}, column ${square.column}`);
     const image = document.createElement("img");
     image.src = square.image;
@@ -75,17 +131,31 @@ function renderGallery() {
     image.width = 230;
     image.height = 270;
     button.append(image);
-    button.addEventListener("click", () => {
-      currentIndex = squares.indexOf(square);
-      showSquare();
-      dialog.showModal();
-    });
+    button.addEventListener("click", () => openSquare(square));
     gallery.append(button);
   }
   count.textContent = query
     ? `${visibleSquares.length} ${visibleSquares.length === 1 ? "square" : "squares"} found`
     : `${squares.length} squares · ${rowCount} rows × ${columnCount} columns`;
   empty.hidden = visibleSquares.length !== 0;
+  mapSection.hidden = !query;
+  if (query) {
+    for (let index = 0; index < squares.length; index++) {
+      const square = squares[index];
+      const color = colors.get(square);
+      const dot = mapDots[index];
+      if (color) dot.style.setProperty("--dot-color", color);
+      else dot.style.removeProperty("--dot-color");
+      dot.setAttribute("aria-label", `${square.title}, row ${square.row}, column ${square.column}${color ? ", search result" : ""}`);
+    }
+    setMapFocus(visibleSquares.length ? squares.indexOf(visibleSquares[0]) : 0);
+  }
+}
+
+function openSquare(square) {
+  currentIndex = squares.indexOf(square);
+  showSquare();
+  dialog.showModal();
 }
 
 function renderDescription(description) {

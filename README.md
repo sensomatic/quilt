@@ -3,7 +3,7 @@
 
 [![Board Status](https://dev.azure.com/acmeofentity/f6a9a146-1244-45d2-8421-c4433fc4efe2/32d13ce2-4f61-416c-aa80-cfdf81ea5714/_apis/work/boardbadge/95bb75a9-7ec9-4cec-8977-7dec560ee5bc)](https://dev.azure.com/acmeofentity/f6a9a146-1244-45d2-8421-c4433fc4efe2/_boards/board/t/32d13ce2-4f61-416c-aa80-cfdf81ea5714/Microsoft.RequirementCategory)
 
-A static gallery of 1,632 quilt squares. The gallery preserves their 48-by-34 arrangement; select a square to view it and its story. Search defaults to titles; select Keywords to search keywords with suggestions, or All fields to search titles, descriptions, keywords and square positions. Square navigation covers the whole quilt, while the gallery retains its search results.
+A static gallery of 1,632 quilt squares. The gallery preserves their 48-by-34 arrangement; select a square to view it and its story. Search defaults to titles; select Keywords to search keywords with suggestions, or All fields to search titles, descriptions, keywords and square positions. The quilt map beneath search results shows their positions using colors matching the image borders. Select any dot to open its square, enlarge the map for easier tapping, or use arrow keys to move around it. Square navigation covers the whole quilt, while the gallery retains its search results.
 
 ## Adding a story
 

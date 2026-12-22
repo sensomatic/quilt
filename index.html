@@ -49,6 +49,14 @@
         <div id="gallery" class="quilt-grid"></div>
       </div>
       <p id="empty" class="empty" hidden>No squares found. Try another name or word.</p>
+      <section id="map-section" class="map-section" aria-labelledby="map-title" hidden>
+        <h3 id="map-title">Quilt map</h3>
+        <p>Colored dots match the search results. Select any dot to open its square; use arrow keys to move around the map.</p>
+        <button id="map-size-toggle" class="map-size-toggle" type="button" aria-pressed="false">Enlarge map</button>
+        <div class="map-scroll">
+          <div id="quilt-map" class="quilt-map" role="group" aria-label="Quilt map"></div>
+        </div>
+      </section>
     </section>
   </main>
 
