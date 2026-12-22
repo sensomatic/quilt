@@ -1,5 +1,5 @@
 {
   "name": "quilt",
-  "pages_build_output_dir": "./public",
+  "assets": "./public",
   "compatibility_date": "2026-12-22"
 }
