@@ -1,5 +1,7 @@
 {
   "name": "quilt",
-  "assets": "./public",
+  "assets": {
+    "directory": "./public"
+  },
   "compatibility_date": "2026-12-22"
 }
