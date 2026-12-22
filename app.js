@@ -38,7 +38,7 @@ const squares = Array.from({ length: rowCount * columnCount }, (_, index) => {
   };
 });
 
-let visibleSquares = squares;
+const verticalSquares = [...squares].sort((a, b) => a.column - b.column || a.row - b.row);
 let currentIndex = 0;
 
 const keywords = [...new Set(squares.flatMap((square) => square.keywords))].sort((a, b) => a.localeCompare(b));
@@ -51,7 +51,7 @@ for (const keyword of keywords) {
 function renderGallery() {
   const query = search.value.trim().toLocaleLowerCase();
   const field = searchFields.querySelector("input:checked").value;
-  visibleSquares = squares.filter((square) => {
+  const visibleSquares = squares.filter((square) => {
     if (!query) return true;
     const values = field === "title"
       ? (square.hasTitle ? [square.title] : [])
@@ -76,7 +76,7 @@ function renderGallery() {
     image.height = 270;
     button.append(image);
     button.addEventListener("click", () => {
-      currentIndex = visibleSquares.indexOf(square);
+      currentIndex = squares.indexOf(square);
       showSquare();
       dialog.showModal();
     });
@@ -86,10 +86,6 @@ function renderGallery() {
     ? `${visibleSquares.length} ${visibleSquares.length === 1 ? "square" : "squares"} found`
     : `${squares.length} squares · ${rowCount} rows × ${columnCount} columns`;
   empty.hidden = visibleSquares.length !== 0;
-}
-
-function getVerticalSquares() {
-  return [...visibleSquares].sort((a, b) => a.column - b.column || a.row - b.row);
 }
 
 function renderDescription(description) {
@@ -104,11 +100,7 @@ function renderDescription(description) {
       link.className = "square-link";
       link.textContent = match[1];
       link.addEventListener("click", () => {
-        if (!visibleSquares.includes(target)) {
-          search.value = "";
-          renderGallery();
-        }
-        currentIndex = visibleSquares.indexOf(target);
+        currentIndex = squares.indexOf(target);
         showSquare();
         dialogDetails.scrollTop = 0;
         detailPosition.focus({ preventScroll: true });
@@ -125,8 +117,7 @@ function renderDescription(description) {
 }
 
 function showSquare() {
-  const square = visibleSquares[currentIndex];
-  const verticalSquares = getVerticalSquares();
+  const square = squares[currentIndex];
   const verticalIndex = verticalSquares.indexOf(square);
   detailImage.src = square.image;
   detailImage.alt = `${square.title}, row ${square.row}, column ${square.column}`;
@@ -142,15 +133,14 @@ function showSquare() {
   previous.disabled = currentIndex === 0;
   up.disabled = verticalIndex === 0;
   down.disabled = verticalIndex === verticalSquares.length - 1;
-  next.disabled = currentIndex === visibleSquares.length - 1;
+  next.disabled = currentIndex === squares.length - 1;
 }
 
 function moveVertically(direction) {
-  const verticalSquares = getVerticalSquares();
-  const verticalIndex = verticalSquares.indexOf(visibleSquares[currentIndex]);
+  const verticalIndex = verticalSquares.indexOf(squares[currentIndex]);
   const target = verticalSquares[verticalIndex + direction];
   if (!target) return;
-  currentIndex = visibleSquares.indexOf(target);
+  currentIndex = squares.indexOf(target);
   showSquare();
 }
 
