@@ -22,3 +22,13 @@ Find a square's row and column by selecting it in the gallery. Keywords are opti
 To link to another square within a description, write `[link text](row-06-column-17)` using the target square's image filename without `.jpg`. The link opens that square in the same dialog. If an active search excludes the target, the search is cleared.
 
 The images in `squares/` are served directly by GitHub Pages. The archive `quilt-squares-aligned.zip` contains the original, unrotated first 104 squares (columns 1–13). To preview locally, run `python3 -m http.server` in the repository and visit `http://localhost:8000/`. Publish from the root of the `main` branch in the repository's Pages settings.
+
+## Cloudflare Pages previews
+
+Connect the repository to Cloudflare Pages and set the build command to:
+
+```sh
+mkdir -p public/squares && cp index.html app.js metadata.js style.css public/ && cp -R squares/. public/squares/
+```
+
+Set the build output directory to `public`. The `name` in `wrangler.jsonc` must match the Cloudflare Pages project name. The Wrangler configuration becomes the source of truth for supported project settings, so incorporate any existing dashboard configuration before deploying. Pull requests can then be tested using their Cloudflare preview URLs, which are public unless protected with Cloudflare Access. The existing GitHub Pages site remains separate.
