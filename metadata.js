@@ -393,11 +393,11 @@ const squareMetadata = {
     keywords: ['Embroidered by Eva 2000']
   },
   "row-46-column-19": { title: "Ann",
-    description: "Ann Davies. Wife of [Bill](row-47-column-20). Mother of [Sue](row-47-column-21), [Jenny](row-47-column-22), [Rosemary](row-47-column-23), [Hugh](row-10-column-20).",
+    description: "Ann Davies. Wife of [Bill](row-47-column-20). Mother of [Sue](row-13-column-21), [Jenny](row-21-column-22), [Rosemary](row-12-column-19), [Hugh](row-10-column-20).",
     keywords: ['Embroidered by Irene and Friends 1974-1976']
   },
   "row-47-column-20": { title: "Bill",
-    description: "Bill (Duncan) Davies. Husband of [Ann](row-46-column-19). Father of [Sue](row-47-column-21), [Jenny](row-47-column-22), [Rosemary](row-47-column-23), [Hugh](row-10-column-20).",
+    description: "Bill (Duncan) Davies. Husband of [Ann](row-46-column-19). Father of [Sue](row-13-column-21), [Jenny](row-21-column-22), [Rosemary](row-12-column-19), [Hugh](row-10-column-20).",
     keywords: ['Embroidered by Irene and Friends 1974-1976']
   }
 };
