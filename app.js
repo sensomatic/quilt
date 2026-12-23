@@ -113,7 +113,7 @@ function renderGallery() {
       ? (square.hasTitle ? [square.title] : [])
       : field === "keywords"
         ? square.keywords
-        : [square.title, square.descriptionText, square.description, square.id, `row ${square.row} column ${square.column}`, ...square.keywords];
+        : [square.title, square.descriptionText, square.description, square.id, `row ${square.row} column ${square.column}`];
     return values.some((value) => value.toLocaleLowerCase().includes(query));
   });
   gallery.classList.toggle("filtered", Boolean(query));
