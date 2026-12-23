@@ -230,7 +230,7 @@ const squareMetadata = {
     keywords: ['Embroidered by Irene and Friends 1974-1976']
   },
   "row-18-column-26": { title: "Orleans",
-    description: "[Catherine](row-17-column-27) Dumas'sOrleans",
+    description: "[Catherine](row-17-column-27) Dumas's Orleans",
     keywords: ['Embroidered by Irene and Friends 1974-1976']
   },
   "row-19-column-14": { title: "Rick",
@@ -296,10 +296,10 @@ const squareMetadata = {
     keywords: ['Embroidered by Irene and Friends 1974-1976']
   },
   "row-29-column-30": { title: "Amy",
-    description: "Amy, rides a [bicycle](row-??-column-??).",
+    description: "Amy, rides a [bicycle](row-29-column-31).",
     keywords: ['Embroidered by Irene and Friends 1974-1976']
   },
-  "row-29-column-30": { title: "Amy's bicycle",
+  "row-29-column-31": { title: "Amy's bicycle",
     description: "[Amy](row-29-column-30)'s bicycle",
     keywords: ['Embroidered by Irene and Friends 1974-1976']
   },
