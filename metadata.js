@@ -2,7 +2,7 @@
 const squareMetadata = {
   "row-01-column-27": {
     title: "Jonathan",
-    description: "Jonathan Smart. Son of [Eva](row-17-column-20) and [David](row-10-column-29). Father of [Jesse](row-15-column-15) and [Jake](row-16-column-21) with [Jo](row-17-column-25). Brother of [Judith](row-18-column-13) and [Jason](row-06-column-11).",
+    description: "Jonathan Smart. Son of [Eva](row-17-column-20) and [David](row-10-column-29). Father of [Jessie](row-17-column-22) and [Jake](row-16-column-21) with [Jo](row-17-column-25). Brother of [Judith](row-18-column-13) and [Jason](row-06-column-11).",
     keywords: ['Embroidered by Irene and Friends 1974-1976']
   },
   "row-02-column-08": {
@@ -12,62 +12,57 @@ const squareMetadata = {
   },
   "row-02-column-26": {
     title: "Alan",
-    description: "Alan Robson. Uncle",
+    description: "Alan Robson. Eva'sUncle",
     keywords: ['Embroidered by Eva 2011']
   },
   "row-04-column-03": {
     title: "Fabian",
-    description: "Fabian Rohne. Son of [Ida](row-05-column-12)",
+    description: "Fabian Rohne. Son of [Ida](row-05-column-12). Brother of [River](row-04-column-07) and [Maia](row-08-column-13).",
     keywords: ['Embroidered by Eva 2011']
   },
   "row-04-column-07": {
     title: "River",
-    description: "Son of [Ida](row-05-column-12)",
+    description: "Son of [Ida](row-05-column-12). Brother of [Fabian](row-04-column-03) and [Maia](row-08-column-13).",
     keywords: ['Embroidered by Eva 2011']
   },
   "row-04-column-25": {
-    title: "Bottom of David Robson's parachute",
-    description: "The top is at row-05-column-24",
+    title: "David Robson's parachute",
+    description: "The bottom of [David Robson](row-04-column-29)'s parachute. See the [Top of his parachute](row-05-column-24)",
     keywords: ['Embroidered by Irene and Friends 1974-1976']
   },
   "row-05-column-24": {
     title: "Top of David Robson's Parachute",
-    description: "The bottom is at row-04-column-25",
+    description: "The top of [David Robson](row-04-column-29)'s parachute. See the [Bottom of his parachute](row-04-column-25)",
     keywords: ['Embroidered by Irene and Friends 1974-1976']
   },
   "row-04-column-29": {
     title: "David",
-    description: "David Robson. Parachutist.",
+    description: "David Robson. Parachutist. [Top of his parachute](row-05-column-24) and [Bottom of his parachute](row-04-column-25)",
     keywords: ['Embroidered by Irene and Friends 1974-1976']
   },
   "row-05-column-09": {
     title: "Katie",
-    description: "Katie the greyhound. Estranged dog of Jason Smart.",
+    description: "Katie the greyhound. [Ida](row-05-column-12)'s greyhound. Beloved of [Jason](row-06-column-11).",
     keywords: ['Embroidered by Eva post 2021']
   },
   "row-05-column-12": {
     title: "Ida",
-    description: "Ida Rohne. Jason's partner for many years.",
+    description: "Ida Rohne. Mother of [Maia](row-08-column-13), [Fabian](row-04-column-03) and [River](row-04-column-07). Owned by [Katie the greyhound](row-05-column-09). Partner of [Jason](row-06-column-11) for many years.",
     keywords: ['Embroidered by Eva 2011']
-  },
-  "row-05-column-09": {
-    title: "Katie",
-    description: "Katie the greyhound",
-    keywords: []
   },
   "row-05-column-19": {
     title: "Marianne",
-    description: "Marianne Savigear. Daughter of Margie and Ronnie",
+    description: "Marianne Savigear. Daughter of [Margie](row-06-column-21) and [Ronnie](row-07-column-23)",
     keywords: ['Embroidered by Irene and Friends 1974-1976']
   },
   "row-05-column-20": {
     title: "Hilary",
-    description: "Hilary Savigear. Daughter of Margie and Ronnie.",
+    description: "Hilary Savigear. Daughter of [Margie](row-06-column-21) and [Ronnie](row-07-column-23).",
     keywords: ['Embroidered by Irene and Friends 1974-1976']
   },
   "row-05-column-32": {
     title: "Yola",
-    description: "Yola Gunn. Wife of Victor. Mother of Judith and Richard.",
+    description: "Yola Gunn. Wife of [Victor](row-06-column-33). Mother of [Judith](row-18-column-13) and [Richard](row-18-column-15).",
     keywords: ['Embroidered by Irene and Friends 1974-1976']
   },
   "row-06-column-11": {
@@ -87,40 +82,43 @@ const squareMetadata = {
   },
   "row-06-column-21": {
     title: "Margie",
-    description: "Margie Savigear. Irene's sister. Mother to Hilary and Marianne.",
+    description: "Margie Savigear. Sister of [Irene](row-40-column-34). Mother of [Hilary](row-05-column-20) and [Marianne](row-05-column-19).",
     keywords: ['Embroidered by Irene and Friends 1974-1976']
   },
   "row-06-column-33": {
     title: "Victor",
-    description: "Victor Gunn. Irene's brother. Father of Judith and Richard (Ben). Fowey Harbour master",
+    description: "Victor Gunn. Brother of [Irene](row-01-column-01). Father of [Judith](row-18-column-13) and [Richard](row-18-column-15) (Ben). Fowey Harbour master",
     keywords: ['Embroidered by Irene and Friends 1974-1976']
   },
   "row-07-column-13": {
     title: "Alda",
-    description: "Alda Rohne. Maia's daughter.",
+    description: "Alda Rohne. [Maia](row-08-column-13)'s daughter.",
     keywords: ['Embroidered by Eva and Sue. Post 2022']
   },
   "row-07-column-23": {
     title: "Ronnie",
-    description: "Ronnie Savigear. Husband of Margie. Father of Hilary and Marianne.",
+    description: "Ronnie Savigear. Husband of [Margie](row-06-column-21). Father of [Hilary](row-05-column-20) and [Marianne](row-05-column-19).",
     keywords: ['Embroidered by Eva 2000']
   },
   "row-07-column-25": {
     title: "Anne",
-    description: "Anne Davies. Wife of Bill.",
-    keywords: ['Embroidered by Irene and Friends 1974-1976']
+    description: "Anne. Partner of [Tim](row-07-column-27). Mother of [George](row-09-column-30) and [Viv](row-07-column-29).",
+    keywords: ['Embroidered by Eva and Sue 26-04-2018']
   },
   "row-07-column-29": {
     title: "Viv",
-    description: "Viv Gunn. Wife of Ben",
-    keywords: ['Embroidered by Eva 2011']
+    description: "Viv. Daughter of [Tim](row-07-column-27) and [Anne](row-07-column-25). Sister of [George](row-09-column-30).",
+    keywords: ['Embroidered by Eva and Sue 26-04-2018']
   },
   "row-06-column-09": { title: "Harriet" },
   "row-08-column-04": { title: "Chris" },
   "row-08-column-13": { title: "Maia" },
-  "row-09-column-23": { title: "Raoul" },
+  "row-09-column-23": { title: "Raoul", },
   "row-09-column-24": { title: "Leila" },
-  "row-09-column-30": { title: "George" },
+  "row-09-column-30": { title: "George",
+    description: "George. Son of [Tim](row-07-column-27) and [Anne](row-07-column-25). Brother of [Viv](row-07-column-29).",
+    keywords: ['Embroidered by Eva and Sue 26-04-2018']
+  },
   "row-10-column-12": { title: "Ethan",
     description: "Ethan Gilbert. Son of [Farida](row-06-column-15) and [Peter](row-06-column-17). Brother of [Gavin](row-11-column-18).",
     keywords: ['Embroidered by Eva 2000']
@@ -135,12 +133,22 @@ const squareMetadata = {
     description: "Gavin Gilbert. Son of [Farida](row-06-column-15) and [Peter](row-06-column-17). Brother of [Ethan](row-10-column-12).",
     keywords: ['Embroidered by Eva 2000']
   },
-  "row-11-column-24": { title: "Tim" },
-  "row-11-column-25": { title: "Emily" },
-  "row-12-column-16": { title: "William",
-    description: "William Gilbert. Son of [Irene](row-40-column-34) and [Charles](row-19-column-28). Brother of [Eva](row-17-column-20) and [Harry](row-12-column-27). Husband of [Ruth](row-02-column-08). Father of [Mandy](row-14-column-17) and [Peter](row-06-column-17).",
+  "row-11-column-24": { title: "Tim",
+    description: "Tim Banks. Son of [Sue](row-13-column-21). Brother of [Emily](row-11-column-25). Father of [Viv](row-07-column-29), and [George](row-09-column-30) with [Anne](row-07-column-25).",
+    keywords: ['Embroidered by Eva 2000']
   },
-  "row-12-column-19": { title: "Rosemary" },
+  "row-11-column-25": { title: "Emily",
+    description: "Emily Banks. Daughter of [Sue](row-13-column-21). Sister of [Tim](row-11-column-24). Mother of [Leila](row-09-column-24), and [Tara](row-10-column-24) with [Raoul](row-09-column-23).",
+    keywords: ['Embroidered by Eva 2000']
+  },
+  "row-12-column-16": { title: "William",
+    description: "William (Will) Gilbert. Son of [Irene](row-40-column-34) and [Charles](row-19-column-28). Brother of [Eva](row-17-column-20) and [Harry](row-12-column-27). Husband of [Ruth](row-02-column-08). Father of [Mandy](row-14-column-17) and [Peter](row-06-column-17).",
+    keywords: ['Embroidered by Irene and Friends 1974-1976']
+  },
+  "row-12-column-19": { title: "Rosemary",
+    description: "Rosemary Davies. Daughter of [Bill](row-47-column-20) and [Ann](row-46-column-19). Sister of [Sue](row-13-column-21), [Jenny](row-13-column-22) and [Hugh](row-10-column-20).",
+    keywords: ['Embroidered by Eva 2000']
+  },
   "row-12-column-27": { title: "Harry",
     description: "Harry Gilbert. Son of [Irene](row-40-column-34) and [Charles](row-19-column-28). Brother of [Eva](row-17-column-20) and [William](row-12-column-16). Father of [Holly](row-15-column-25) with [Awn](row-12-column-28).",
     keywords: ['Embroidered by Irene and Friends 1974-1976']
@@ -150,7 +158,7 @@ const squareMetadata = {
     keywords: ['Embroidered by Eva 2000']
   },
   "row-13-column-21": { title: "Sue",
-    description: "Sue Banks (Davies). Daughter of [Bill](row-12-column-16) and [Anne](row-12-column-19). Sister of [Jenny](row-13-column-22), [Rosemary](row-12-column-19) and [Hugh](row-10-column-20). Mother of [Emily](row-11-column-25) and [Tim](row-11-column-24).",
+    description: "Sue Banks (Davies). Daughter of [Bill](row-47-column-20) and [Ann](row-46-column-19). Sister of [Jenny](row-13-column-22), [Rosemary](row-12-column-19) and [Hugh](row-10-column-20). Mother of [Emily](row-11-column-25) and [Tim](row-11-column-24).",
   },
   "row-14-column-12": { title: "Zac",
     description: "Zac Ramirez (Gilbert). Son of [Mandy](row-14-column-17) and [Jesse](row-15-column-15).",
@@ -161,40 +169,54 @@ const squareMetadata = {
     keywords: ['Embroidered by Irene and Friends 1974-1976']
   },
   "row-15-column-15": { title: "Jesse",
-    description: "Jessica (Jessie) Smart. Daughter of [Jonathan](row-01-column-27) and [Jo](row-17-column-25). Sister of [Jake](row-16-column-21).",
+    description: "Jesse Ramirez. Husband of [Mandy](row-14-column-17). Father of [Zac](row-14-column-12).",
   },
   "row-15-column-25": { title: "Holly",
     description: "Holly Gilbert. Daughter of [Harry](row-12-column-27) and [Awn](row-12-column-28).",
   },
-  "row-16-column-13": { title: "Kate" },
-  "row-16-column-21": { title: "Jake",
-    description: "Jake Smart. Son of [Jonathan](row-01-column-27) and [Jo](row-17-column-25). Brother of [Jesse](row-15-column-15).",
+  "row-16-column-13": { title: "Kate",
+    description: "Kate Gunn. Cousin of [Eva](row-17-column-20).",
+    keywords: ['Embroidered by Eva 2000']
   },
-  "row-17-column-04": { title: "Maria" },
+  "row-16-column-21": { title: "Jake",
+    description: "Jake Smart. Son of [Jonathan](row-01-column-27) and [Jo](row-17-column-25). Brother of [Jessie](row-17-column-22).",
+  },
+  "row-17-column-04": { title: "Maria",
+    description: "Maria Greenbaum. Friend of [Eva](row-17-column-20) from Longton Ave. Received a note on solving solitaire from Alan Turing",
+    keywords: ['Embroidered by Irene and Friends 1974-1976']
+  },
   "row-17-column-20": { title: "Eva",
     description: "Eva Smart (Gilbert).Daughter of [Irene](row-40-column-34) and [Charles](row-19-column-28). Sister of [Harry](row-12-column-27) and [William](row-12-column-16). Mother of [Judith](row-18-column-13), [Jason](row-06-column-11) and [Jonathan](row-01-column-27) with [David](row-10-column-29)",
     keywords: ['Embroidered by Irene and Friends 1974-1976']
   },
+  "row-17-column-22": {title: "Jessie",
+    description: "Jessie Smart. Daughter of [Jonathan](row-01-column-27) and [Jo](row-17-column-25). Sister of [Jake](row-16-column-21).",
+    keywords: ['Embroidered by Eva 2000']
+  },
   "row-17-column-25": { title: "Jo",
-    description: "Jo Smart. Partner of [Jonathan](row-01-column-27). Mother of [Jesse](row-15-column-15) and [Jake](row-16-column-21).",
+    description: "Jo Franks. Partner of [Jonathan](row-01-column-27). Mother of [Jessie](row-17-column-22) and [Jake](row-16-column-21).",
   },
   "row-18-column-13": { title: "Judith",
     description: "Judith Smart. Partner of [Len](row-20-column-12). Daughter of [Eva](row-17-column-20) and [David](row-10-column-29). Sister of [Jason](row-06-column-11) and [Jonathan](row-01-column-27).",
     keywords: ['Embroidered by Irene and Friends 1974-1976']
   },
-  "row-18-column-26": { title: "Richard" },
+  "row-18-column-26": { title: "Richard",
+    description: "Richard Gunn. Son of [Victor](row-12-column-30) and [Yola](row-12-column-31). Cousin of [Eva](row-17-column-20).",
+  },
   "row-19-column-14": { title: "Rick" },
   "row-19-column-16": { title: "Angela" },
   "row-19-column-26": { title: "Alice" },
-  "row-19-column-28": { title: "Charles" },
-  "row-20-column-08": { title: "Hilla" },
+  "row-19-column-28": { title: "Charles",
+    description: "Charles Gilbert. Husband of [Irene](row-40-column-34). Father of [William](row-12-column-16), [Eva](row-17-column-20) and [Harry](row-12-column-27). Nuclear Physicist (E-mc^2).",
+  },
+  "row-20-column-08": { title: "Hilla"},
   "row-20-column-12": { title: "Len",
     description: "Len Holsgrove. Partner of [Judith](row-18-column-13).",
     keywords: ['Embroidered by Eva 2000']
   },
-  "row-21-column-22": { title: "Jenny" },
+  "row-21-column-22": { title: "Jenny"},
   "row-22-column-08": { title: "Barb" },
-  "row-25-column-05": { title: "Judith" },
+  "row-25-column-05": { title: "Judith",},
   "row-26-column-06": { title: "Richard" },
   "row-26-column-10": { title: "Jean" },
   "row-26-column-12": { title: "Archie" },
@@ -206,7 +228,7 @@ const squareMetadata = {
   "row-30-column-26": { title: "Ann" },
   "row-31-column-15": { title: "Vicky" },
   "row-31-column-19": { title: "Roger" },
-  "row-33-column-12": { title: "George" },
+  "row-33-column-12": { title: "George"},
   "row-34-column-19": { title: "Andrew" },
   "row-35-column-20": { title: "Ben" },
   "row-37-column-10": {
@@ -243,7 +265,10 @@ const squareMetadata = {
     description: "Bill Gilbert. Brother of [Charles](row-19-column-28). Husband of [Gladys](row-40-column-22). Brother in law of [Irene](row-40-column-34).",
     keywords: ['Added by Irene and Friends 1974-1976']
   },
-  "row-40-column-34": { title: "Irene Gilbert" },
+  "row-40-column-34": { title: "Irene Gilbert",
+    description: "Irene Gilbert. Creator of this quilt! Wife of [Charles](row-19-column-28). Mother of [William](row-12-column-16), [Eva](row-17-column-20) and [Harry](row-12-column-27).",
+    keywords: ['Added by Irene and Friends 1974-1976']
+  },
   "row-41-column-04": { title: "Eva",
     description: "Eva Goodall",
     keywords: ['Added by Irene and Friends 1974-1976']
@@ -257,6 +282,12 @@ const squareMetadata = {
   },
   "row-43-column-24": { title: "Muriel" },
   "row-44-column-17": { title: "Richard" },
-  "row-46-column-19": { title: "Ann" },
-  "row-47-column-20": { title: "Bill" }
+  "row-46-column-19": { title: "Ann",
+    description: "Ann Davies. Wife of [Bill](row-47-column-20). Mother of [Sue](row-47-column-21), [Jenny](row-47-column-22), [Rosemary](row-47-column-23), [Hugh](row-47-column-24).",
+    keywords: ['Added by Irene and Friends 1974-1976']
+  },
+  "row-47-column-20": { title: "Bill",
+    description: "Bill (Duncan) Davies. Husband of [Ann](row-46-column-19). Father of [Sue](row-47-column-21), [Jenny](row-47-column-22), [Rosemary](row-47-column-23), [Hugh](row-47-column-24).",
+    keywords: ['Added by Irene and Friends 1974-1976']
+  }
 };
