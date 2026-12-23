@@ -2,7 +2,7 @@
 const squareMetadata = {
   "row-01-column-27": {
     title: "Jonathan",
-    description: "Jonathan Smart. Son of [Eva](row-17-column-20) and [David](row-10-column-29). Brother of [Judith](row-18-column-13) and [Jason](row-06-column-11). Father of [Jesse](row-15-column-15) and [Jake](row-16-column-21) with [Jo](row-17-column-25).",
+    description: "Jonathan Smart. Son of [Eva](row-17-column-20) and [David](row-10-column-29). Father of [Jesse](row-15-column-15) and [Jake](row-16-column-21) with [Jo](row-17-column-25). Brother of [Judith](row-18-column-13) and [Jason](row-06-column-11).",
     keywords: ['Embroidered by Irene and Friends 1974-1976']
   },
   "row-02-column-08": {
