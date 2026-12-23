@@ -15,6 +15,7 @@ const detailTitle = document.querySelector("#dialog-title");
 const detailDescription = document.querySelector("#detail-description");
 const detailKeywords = document.querySelector("#detail-keywords");
 const originalLink = document.querySelector("#original-link");
+const back = document.querySelector("#back");
 const previous = document.querySelector("#previous");
 const up = document.querySelector("#up");
 const down = document.querySelector("#down");
@@ -43,6 +44,7 @@ const squares = Array.from({ length: rowCount * columnCount }, (_, index) => {
 
 const verticalSquares = [...squares].sort((a, b) => a.column - b.column || a.row - b.row);
 let currentIndex = 0;
+const squareHistory = [];
 let focusedMapIndex = 0;
 
 const resultColors = [];
@@ -153,9 +155,17 @@ function renderGallery() {
 }
 
 function openSquare(square) {
+  squareHistory.length = 0;
   currentIndex = squares.indexOf(square);
   showSquare();
   dialog.showModal();
+}
+
+function navigateToSquare(index, fromLink = false) {
+  if (index === currentIndex) return;
+  if (fromLink || squareHistory.length) squareHistory.push(currentIndex);
+  currentIndex = index;
+  showSquare();
 }
 
 function renderDescription(description) {
@@ -170,8 +180,7 @@ function renderDescription(description) {
       link.className = "square-link";
       link.textContent = match[1];
       link.addEventListener("click", () => {
-        currentIndex = squares.indexOf(target);
-        showSquare();
+        navigateToSquare(squares.indexOf(target), true);
         dialogDetails.scrollTop = 0;
         detailPosition.focus({ preventScroll: true });
       });
@@ -200,6 +209,7 @@ function showSquare() {
   detailKeywords.textContent = square.keywords.join(" · ");
   detailKeywords.hidden = square.keywords.length === 0;
   originalLink.href = square.image;
+  back.disabled = squareHistory.length === 0;
   previous.disabled = currentIndex === 0;
   up.disabled = verticalIndex === 0;
   down.disabled = verticalIndex === verticalSquares.length - 1;
@@ -210,8 +220,7 @@ function moveVertically(direction) {
   const verticalIndex = verticalSquares.indexOf(squares[currentIndex]);
   const target = verticalSquares[verticalIndex + direction];
   if (!target) return;
-  currentIndex = squares.indexOf(target);
-  showSquare();
+  navigateToSquare(squares.indexOf(target));
 }
 
 function updateSearchField() {
@@ -226,15 +235,20 @@ function updateSearchField() {
 search.addEventListener("input", renderGallery);
 searchFields.addEventListener("change", updateSearchField);
 document.querySelector(".close").addEventListener("click", () => dialog.close());
-previous.addEventListener("click", () => {
-  currentIndex--;
+back.addEventListener("click", () => {
+  if (!squareHistory.length) return;
+  currentIndex = squareHistory.pop();
   showSquare();
+  dialogDetails.scrollTop = 0;
+  if (back.disabled) detailPosition.focus({ preventScroll: true });
+});
+previous.addEventListener("click", () => {
+  navigateToSquare(currentIndex - 1);
 });
 up.addEventListener("click", () => moveVertically(-1));
 down.addEventListener("click", () => moveVertically(1));
 next.addEventListener("click", () => {
-  currentIndex++;
-  showSquare();
+  navigateToSquare(currentIndex + 1);
 });
 dialog.addEventListener("click", (event) => {
   if (event.target === dialog) dialog.close();
