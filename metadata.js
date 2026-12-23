@@ -2,12 +2,12 @@
 const squareMetadata = {
   "row-01-column-27": {
     title: "Jonathan",
-    description: "Jonathan Smart. Son of [Eva](row-17-column-20) and [David](row-10-column-29). Brother of [Judith](row-18-column-13) and [Jason](row-06-column-11). Father of [Jesse](row-??-column-??) and [Jake](row-??-column-??) with [Jo](row-??-column-??).",
+    description: "Jonathan Smart. Son of [Eva](row-17-column-20) and [David](row-10-column-29). Brother of [Judith](row-18-column-13) and [Jason](row-06-column-11). Father of [Jesse](row-15-column-15) and [Jake](row-16-column-21) with [Jo](row-17-column-25).",
     keywords: ['Embroidered by Irene and Friends 1974-1976']
   },
   "row-02-column-08": {
     title: "Ruth",
-    description: "Ruth Gilbert. Wife of [William](row-12-column-16). Mother of [Peter](row-06-column-17) and [Mandy](row-12-column-18).",
+    description: "Ruth Gilbert. Mother of [Peter](row-06-column-17) and [Mandy](row-12-column-18) with [William](row-12-column-16)",
     keywords: ['Embroidered by Irene and Friends 1974-1976']
   },
   "row-02-column-26": {
@@ -17,12 +17,12 @@ const squareMetadata = {
   },
   "row-04-column-03": {
     title: "Fabian",
-    description: "Fabian Rohne. Son of Ida",
+    description: "Fabian Rohne. Son of [Ida](row-05-column-12)",
     keywords: ['Embroidered by Eva 2011']
   },
   "row-04-column-07": {
     title: "River",
-    description: "Son of Ida",
+    description: "Son of [Ida](row-05-column-12)",
     keywords: ['Embroidered by Eva 2011']
   },
   "row-04-column-25": {
@@ -150,7 +150,7 @@ const squareMetadata = {
     keywords: ['Embroidered by Eva 2000']
   },
   "row-13-column-21": { title: "Sue",
-    description: "Sue Banks (Davies). Daughter of [Bill](row-12-column-16) and [Anne](row-12-column-19). Sister of [Jenny](row-13-column-22), [Rosemary](row-12-column-19) and [Hugh](row-10-column-20). Mother of [Emily](row-11-column-25) and [Tim](row-11-column-24) with [Jonathan].",
+    description: "Sue Banks (Davies). Daughter of [Bill](row-12-column-16) and [Anne](row-12-column-19). Sister of [Jenny](row-13-column-22), [Rosemary](row-12-column-19) and [Hugh](row-10-column-20). Mother of [Emily](row-11-column-25) and [Tim](row-11-column-24).",
   },
   "row-14-column-12": { title: "Zac",
     description: "Zac Ramirez (Gilbert). Son of [Mandy](row-14-column-17) and [Jesse](row-15-column-15).",
@@ -161,7 +161,7 @@ const squareMetadata = {
     keywords: ['Embroidered by Irene and Friends 1974-1976']
   },
   "row-15-column-15": { title: "Jesse",
-    description: "Jesse Smart. Son of [Jonathan](row-01-column-27) and [Jo](row-17-column-25). Brother of [Jake](row-16-column-21).",
+    description: "Jessica (Jessie) Smart. Daughter of [Jonathan](row-01-column-27) and [Jo](row-17-column-25). Sister of [Jake](row-16-column-21).",
   },
   "row-15-column-25": { title: "Holly",
     description: "Holly Gilbert. Daughter of [Harry](row-12-column-27) and [Awn](row-12-column-28).",
@@ -175,7 +175,9 @@ const squareMetadata = {
     description: "Eva Smart (Gilbert).Daughter of [Irene](row-40-column-34) and [Charles](row-19-column-28). Sister of [Harry](row-12-column-27) and [William](row-12-column-16). Mother of [Judith](row-18-column-13), [Jason](row-06-column-11) and [Jonathan](row-01-column-27) with [David](row-10-column-29)",
     keywords: ['Embroidered by Irene and Friends 1974-1976']
   },
-  "row-17-column-25": { title: "Jo" },
+  "row-17-column-25": { title: "Jo",
+    description: "Jo Smart. Partner of [Jonathan](row-01-column-27). Mother of [Jesse](row-15-column-15) and [Jake](row-16-column-21).",
+  },
   "row-18-column-13": { title: "Judith",
     description: "Judith Smart. Partner of [Len](row-20-column-12). Daughter of [Eva](row-17-column-20) and [David](row-10-column-29). Sister of [Jason](row-06-column-11) and [Jonathan](row-01-column-27).",
     keywords: ['Embroidered by Irene and Friends 1974-1976']
