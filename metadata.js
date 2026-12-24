@@ -42,7 +42,7 @@ const squareMetadata = {
   },
   "row-05-column-09": {
     title: "Katie",
-    description: "Katie the greyhound. [Ida](row-05-column-12)'s greyhound. Beloved of [Jason](row-06-column-11).",
+    description: "Katie the greyhound. [Ida](row-05-column-12)'s greyhound. [Jason](row-06-column-11)'s best friend.",
     keywords: ['Embroidered by Eva post 2021']
   },
   "row-05-column-12": {
@@ -102,12 +102,12 @@ const squareMetadata = {
   },
   "row-07-column-25": {
     title: "Anne",
-    description: "Anne. Partner of [Tim](row-07-column-27). Mother of [George](row-09-column-30) and [Viv](row-07-column-29).",
+    description: "Anne. Partner of [Tim](row-11-column-24). Mother of [George](row-09-column-30) and [Viv](row-07-column-29).",
     keywords: ['Embroidered by Eva and Sue 26-04-2018']
   },
   "row-07-column-29": {
     title: "Viv",
-    description: "Viv. Daughter of [Tim](row-07-column-27) and [Anne](row-07-column-25). Sister of [George](row-09-column-30).",
+    description: "Viv. Daughter of [Tim](row-11-column-24) and [Anne](row-07-column-25). Sister of [George](row-09-column-30).",
     keywords: ['Embroidered by Eva and Sue 26-04-2018']
   },
   "row-06-column-09": { title: "Harriet",
@@ -130,7 +130,7 @@ const squareMetadata = {
     keywords: ['Embroidered by Eva and Sue 26-04-2018']
   },
   "row-09-column-30": { title: "George",
-    description: "George. Son of [Tim](row-07-column-27) and [Anne](row-07-column-25). Brother of [Viv](row-07-column-29).",
+    description: "George. Son of [Tim](row-11-column-24) and [Anne](row-07-column-25). Brother of [Viv](row-07-column-29).",
     keywords: ['Embroidered by Eva and Sue 26-04-2018']
   },
   "row-10-column-12": { title: "Ethan",
@@ -264,7 +264,7 @@ const squareMetadata = {
     keywords: ['Embroidered by Eva 2000']
   },
   "row-25-column-05": { title: "Judith",
-    description: "Judith Taylor (Gunn). Appeared on [University Challenge on TV](row-26-column-05). Daughter of [Victor](row-??-column-??) and [Yola](row-??-column-??).",
+    description: "Judith Taylor (Gunn). Appeared on [University Challenge on TV](row-26-column-05). Daughter of [Victor](row-06-column-33) and [Yola](row-05-column-32).",
     keywords: ['Embroidered by Irene and Friends 1974-1976']
   },
   "row-26-column-05": { title: "University Challenge on TV",
@@ -272,11 +272,12 @@ const squareMetadata = {
     keywords: ['Embroidered by Irene and Friends 1974-1976']
   },
   "row-26-column-06": { title: "Richard",
-    description: "Richard Gunn. Son of [Victor](row-12-column-30) and [Yola](row-12-column-31). Brother of [Judith](row-25-column-05).",
+    description: "Richard Gunn. Son of [Victor](row-06-column-33) and [Yola](row-05-column-32). Brother of [Judith](row-25-column-05).",
     keywords: ['Embroidered by Irene and Friends 1974-1976']
   },
   "row-26-column-10": { title: "Jean",
-    keywords: ['Embroidered by Irene and Friends 1974-1976']
+    description: "Jean Gunn. Aunt of [Eva](row-17-column-20).",
+    keywords: ['Embroidered by Eva 2000']
   },
   "row-26-column-12": { title: "Archie",
     keywords: ['Embroidered by Irene and Friends 1974-1976']
@@ -330,6 +331,10 @@ const squareMetadata = {
   "row-35-column-20": { title: "Ben",
     description: "Ben Gunn?.",
     keywords: ['Unknown']
+  },
+  "row-35-column-24": { title: "Dorothy",
+    description: "Dorothy Robson. [Eva](row-17-column-20)'s aunt.",
+    keywords: ['Embroidered by Eva 2000']
   },
   "row-37-column-10": {
     title: "Luca",
@@ -394,6 +399,10 @@ const squareMetadata = {
   },
   "row-46-column-19": { title: "Ann",
     description: "Ann Davies. Wife of [Bill](row-47-column-20). Mother of [Sue](row-13-column-21), [Jenny](row-21-column-22), [Rosemary](row-12-column-19), [Hugh](row-10-column-20).",
+    keywords: ['Embroidered by Irene and Friends 1974-1976']
+  },
+  "row-47-column-08": { title: "Alys",
+    description: "Alys",
     keywords: ['Embroidered by Irene and Friends 1974-1976']
   },
   "row-47-column-20": { title: "Bill",
