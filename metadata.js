@@ -197,6 +197,9 @@ const squareMetadata = {
     description: "Holly Gilbert. Daughter of [Harry](row-12-column-27) and [Awn](row-12-column-28).",
     keywords: ['Embroidered by Eva 2000']
   },
+  "row-16-column-05": { title: "Irmgard",
+    keywords: ['Embroidered by Irene and Friends 1974-1976']
+  },
   "row-16-column-13": { title: "Kate",
     description: "Kate Gunn. Cousin of [Eva](row-17-column-20).",
     keywords: ['Embroidered by Eva 2000']
@@ -254,6 +257,10 @@ const squareMetadata = {
   "row-20-column-12": { title: "Len",
     description: "Len Holsgrove. Partner of [Judith](row-18-column-13).",
     keywords: ['Embroidered by Eva 2000']
+  },
+  "row-20-column-12": { title: "Ollie",
+    description: "[Eva](row-17-column-20)'s cat. We come in peace.",
+    keywords: ['Embroidered by Eva 2011']
   },
   "row-21-column-22": { title: "Jenny",
     description: "Jenny Davies. Daughter of [Ann](row-46-column-19) and [Bill](row-47-column-20). Sister of [Sue](row-13-column-21), [Rosemary](row-12-column-19) and [Hugh](row-10-column-20).",
