@@ -69,11 +69,11 @@ const squareMetadata = {
     keywords: ['Embroidered by Eva 2000']
   },
   "row-39-column-12": { title: "Kim",
-    description: "Kim Allen. Friend of [Eva](row-17-column-20) since 1981! Partner of [Loz](row-40-column-11).",
+    description: "Kim Allen. Friend of [Eva](row-17-column-20) since 1981!",
     keywords: ['Embroidered by Eva 2000']
   },
   "row-40-column-11": { title: "Loz",
-    description: "Lorraine Fordham. Long time friend of [Eva](row-17-column-20), and partner of [Kim](row-39-column-12).",
+    description: "Loraine Fordham. Long time friend of [Eva](row-17-column-20).",
     keywords: ['Embroidered by Eva 2011']
   },
   "row-28-column-22": { title: "Angela",
