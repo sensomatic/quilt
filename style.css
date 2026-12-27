@@ -50,6 +50,8 @@ input:focus-visible, button:focus-visible, a:focus-visible, .quilt-scroll:focus-
 .table-scroll { overflow-x: auto; }
 .squares-list table { width: 100%; border-collapse: collapse; font: 13px/1.5 Arial, sans-serif; text-align: left; }
 .squares-list th, .squares-list td { padding: 8px; border-bottom: 1px solid #e1e2d9; vertical-align: top; }
+.squares-list td.position-cell { background: var(--position-color); color: var(--position-text-color); }
+.position-cell .square-link { color: inherit; }
 .squares-list th button { border: 0; padding: 0; background: none; color: #405b43; font: 700 13px Arial, sans-serif; cursor: pointer; }
 .squares-list th[aria-sort="ascending"] button::after { content: " ↑"; }
 .squares-list th[aria-sort="descending"] button::after { content: " ↓"; }
@@ -57,8 +59,6 @@ input:focus-visible, button:focus-visible, a:focus-visible, .quilt-scroll:focus-
 .squares-map-section h3 { margin: 0 0 8px; font-size: 24px; font-weight: normal; }
 .squares-map { grid-template-rows: repeat(48, 10px); background: #e9eee5; }
 .squares-map.enlarged { grid-template-rows: repeat(48, 24px); }
-.map-reference { padding: 0; border: 0; background: transparent; color: #333a31; font: 3px Arial, sans-serif; cursor: pointer; }
-.squares-map.enlarged .map-reference { font-size: 7px; }
 .map-reference:focus-visible { z-index: 1; outline-offset: 0; }
 footer { display: flex; justify-content: space-between; gap: 20px; padding: 28px 6%; border-top: 1px solid #e1e2d9; color: #858b7f; font: 12px Arial, sans-serif; }
 footer span:first-child { color: #50614f; font: 18px Georgia, serif; }

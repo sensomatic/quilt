@@ -110,6 +110,7 @@ for (const keyword of keywords) {
 }
 
 const listedSquares = squares.filter((square) => Object.hasOwn(squareMetadata, square.id));
+const listColors = new Map(listedSquares.map((square, index) => [square, resultColors[index]]));
 const listBody = document.querySelector("#squares-list-body");
 const squaresMap = document.querySelector("#squares-map");
 const listHeaders = document.querySelectorAll("[data-sort]");
@@ -118,6 +119,15 @@ let sortDirection = -1;
 
 function squarePosition(square) {
   return `${String(square.row).padStart(2, "0")}.${String(square.column).padStart(2, "0")}`;
+}
+
+function contrastingTextColor(color) {
+  const channels = color.match(/\d+/g).map((value) => {
+    const channel = Number(value) / 255;
+    return channel <= 0.04045 ? channel / 12.92 : ((channel + 0.055) / 1.055) ** 2.4;
+  });
+  const luminance = 0.2126 * channels[0] + 0.7152 * channels[1] + 0.0722 * channels[2];
+  return luminance > 0.179 ? "#000" : "#fff";
 }
 
 function renderSquaresList() {
@@ -132,6 +142,7 @@ function renderSquaresList() {
   listBody.replaceChildren();
   squaresMap.replaceChildren();
   for (const square of visibleSquares) {
+    const color = listColors.get(square);
     const row = document.createElement("tr");
     for (const value of [square.hasTitle ? square.title : "", square.descriptionText, square.keywords.join(", ")]) {
       const cell = document.createElement("td");
@@ -139,6 +150,9 @@ function renderSquaresList() {
       row.append(cell);
     }
     const positionCell = document.createElement("td");
+    positionCell.className = "position-cell";
+    positionCell.style.setProperty("--position-color", color);
+    positionCell.style.setProperty("--position-text-color", contrastingTextColor(color));
     const position = document.createElement("button");
     position.type = "button";
     position.className = "square-link";
@@ -150,10 +164,10 @@ function renderSquaresList() {
 
     const reference = document.createElement("button");
     reference.type = "button";
-    reference.className = "map-reference";
+    reference.className = "map-dot map-reference";
     reference.style.gridRow = square.row;
     reference.style.gridColumn = square.column;
-    reference.textContent = squarePosition(square);
+    reference.style.setProperty("--dot-color", color);
     reference.setAttribute("aria-label", `${square.title}, row ${square.row}, column ${square.column}`);
     reference.addEventListener("click", () => openSquare(square));
     squaresMap.append(reference);
