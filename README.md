@@ -5,7 +5,7 @@
 
 A static gallery of 1,632 quilt squares. The gallery preserves their 48-by-34 arrangement; select a square to view it and its story. Search defaults to titles; select Keywords to search keywords with suggestions, or All fields to search titles, descriptions, keywords and square positions. The quilt map beneath search results shows their positions using colors matching the image borders. Select any dot to open its square, enlarge the map for easier tapping, or use arrow keys to move around it. Square navigation covers the whole quilt, while the gallery retains its search results.
 
-The Squares list shows every metadata entry independently of the gallery search. Sort by clicking a column heading, or filter by any era; its map shows the positions of the listed squares with colors matching their Position cells and can be enlarged. Select a position in the list or a dot on the map to preview the square, then select the preview to open its details.
+The links at the top lead to the gallery, Squares list, and Squares map. The Squares list shows every metadata entry independently of the gallery search. Sort by clicking a column heading, or filter by any era; its map shows the positions of the listed squares with colors matching their Position cells and can be enlarged. Select a position in the list or a dot on the map to preview the square, then select the preview to open its details.
 
 ## Adding a story
 
