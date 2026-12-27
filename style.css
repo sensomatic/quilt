@@ -7,6 +7,7 @@ body { margin: 0; }
 h1, h2, p { margin-top: 0; }
 h1 { margin-bottom: 20px; font-size: clamp(54px, 8vw, 104px); line-height: 1; font-weight: normal; letter-spacing: -.055em; }
 .intro { max-width: 490px; color: #526250; font-size: 19px; line-height: 1.65; }
+.hero-links { display: flex; flex-wrap: wrap; gap: 0 24px; }
 .explore-link, #original-link { display: inline-block; margin-top: 16px; color: #405b43; font: 700 13px Arial, sans-serif; text-decoration-thickness: 1px; text-underline-offset: 6px; }
 .explore-link span, #original-link span { margin-left: 9px; }
 .content { max-width: 1440px; margin: auto; padding: 78px 6% 100px; }
