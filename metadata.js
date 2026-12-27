@@ -131,8 +131,13 @@ const squareMetadata = {
     description: "Jenny Davies. Daughter of [Ann](row-46-column-19) and [Bill](row-47-column-20). Sister of [Sue](row-13-column-21), [Rosemary](row-12-column-19) and [Hugh](row-10-column-20).",
     keywords: ['Embroidered by Eva 2000']
   },
+  "row-29-column-13": { title: "Sailing",
+    description: "Hiring sail boats at [Horning](row-29-column-14) on the Norfolk broads, was a regular Easter holiday for Irene and her friends.",
+    keywords: ['Embroidered by Irene and Friends 1974-1976']
+  },
   "row-29-column-14": { title: "Horning",
-    keywords: ['Embroidered by Irene and Friends 1974-1976', 'More info wanted']
+    description: "Village on the Norfolk broads. Irene and her friends hired [yachts](row-29-column-13) and sailed for a week every Easter.",
+    keywords: ['Embroidered by Irene and Friends 1974-1976']
   },
   "row-40-column-03": {title: "Music of Alison",
     description: "Music of [Alison](row-39-column-02).",
@@ -293,7 +298,7 @@ const squareMetadata = {
     keywords: ['Embroidered by Eva 2000']
   },
   "row-22-column-08": { title: "Barb",
-    description: "Barbara Maher (Greenbaum). Mother of [Hilla](row-20-column-08), and [Maria](row-20-column-09), from Longton Ave. Cake baker and author",
+    description: "Barbara Maher (Greenbaum). Daughter of [Hilla](row-20-column-08). Sister of [Maria](row-17-column-04). From Longton Ave. Cake baker and author",
     keywords: ['Embroidered by Eva 2000']
   },
   "row-25-column-05": { title: "Judith",
@@ -333,7 +338,7 @@ const squareMetadata = {
     keywords: ['Embroidered by Irene and Friends 1974-1976']
   },
   "row-20-column-08": { title: "Hilla",
-    description: "Hilla Greenbaum. Daughter of [Barb](row-22-column-08), and sister of [Maria](row-20-column-09). Friends from Longton Ave.",
+    description: "Hilla Greenbaum. Mother of [Maria](row-17-column-04) and [Barb](row-22-column-08). Friends from Longton Ave.",
     keywords: ['Embroidered by Irene and Friends 1974-1976']
   },
   "row-06-column-21": {
@@ -377,7 +382,7 @@ const squareMetadata = {
     keywords: ['Embroidered by Irene and Friends 1974-1976', 'More info wanted']
   },
   "row-17-column-04": { title: "Maria",
-    description: "Maria Greenbaum. Daughter of [Barb](row-22-column-08), and sister of [Hilla](row-20-column-08). Received a note on solving solitaire from Alan Turing. Friends from Longton Ave.",
+    description: "Maria Summerscale (Greenbaum). Daughter of [Hilla](row-20-column-08). Sister of [Barb](row-22-column-08). Received a note on solving solitaire from Alan Turing. Friends from Longton Ave.",
     keywords: ['Embroidered by Irene and Friends 1974-1976']
   },
   "row-07-column-13": {
