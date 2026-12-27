@@ -111,7 +111,7 @@ const squareMetadata = {
     keywords: ['Embroidered by Eva and Sue 26-04-2018']
   },
   "row-06-column-09": { title: "Harriet",
-    keywords: ['Embroidered by Irene and Friends 1974-1976']
+    keywords: ['Embroidered by Irene and Friends 1974-1976', 'More info wanted']
   },
   "row-08-column-04": { title: "Chris",
     description: "Chris Thorpe. Partner of [Maia](row-08-column-13), and father of [Alda](row-07-column-13) and Bronte.",
@@ -198,7 +198,7 @@ const squareMetadata = {
     keywords: ['Embroidered by Eva 2000']
   },
   "row-16-column-05": { title: "Irmgard",
-    keywords: ['Embroidered by Irene and Friends 1974-1976']
+    keywords: ['Embroidered by Irene and Friends 1974-1976', 'More info wanted']
   },
   "row-16-column-13": { title: "Kate",
     description: "Kate Gunn. Cousin of [Eva](row-17-column-20).",
@@ -226,7 +226,7 @@ const squareMetadata = {
   },
   "row-17-column-27": { title: "Catherine",
     description: "Catherine Dumas. [Orleans](row-18-column-26)",
-    keywords: ['Embroidered by Irene and Friends 1974-1976']
+    keywords: ['Embroidered by Irene and Friends 1974-1976', 'More info wanted']
   },
   "row-18-column-13": { title: "Judith",
     description: "Judith Smart. Partner of [Len](row-20-column-12). Daughter of [Eva](row-17-column-20) and [David](row-10-column-29). Sister of [Jason](row-06-column-11) and [Jonathan](row-01-column-27).",
@@ -234,14 +234,14 @@ const squareMetadata = {
   },
   "row-18-column-26": { title: "Orleans",
     description: "[Catherine](row-17-column-27) Dumas's Orleans",
-    keywords: ['Embroidered by Irene and Friends 1974-1976']
+    keywords: ['Embroidered by Irene and Friends 1974-1976', 'More info wanted']
   },
   "row-19-column-14": { title: "Rick",
     description: "Rick Short. Previous partner of [Judith](row-18-column-13) Smart.",
     keywords: ['Embroidered by Eva 2000']
   },
   "row-19-column-16": { title: "Angela",
-    keywords: ['Embroidered by Irene and Friends 1974-1976']
+    keywords: ['Embroidered by Irene and Friends 1974-1976', 'More info wanted']
   },
   "row-19-column-26": { title: "Alice",
     keywords: ['Embroidered by Irene and Friends 1974-1976']
@@ -298,18 +298,18 @@ const squareMetadata = {
     keywords: ['Embroidered by Eva 2000']
   },
   "row-28-column-22": { title: "Angela",
-    keywords: ['Embroidered by Irene and Friends 1974-1976']
+    keywords: ['Embroidered by Irene and Friends 1974-1976', 'More info wanted']
   },
   "row-29-column-14": { title: "Horning",
-    keywords: ['Embroidered by Irene and Friends 1974-1976']
+    keywords: ['Embroidered by Irene and Friends 1974-1976', 'More info wanted']
   },
   "row-29-column-30": { title: "Amy",
     description: "Amy, rides a [bicycle](row-29-column-31).",
-    keywords: ['Embroidered by Irene and Friends 1974-1976']
+    keywords: ['Embroidered by Irene and Friends 1974-1976', 'More info wanted']
   },
   "row-29-column-31": { title: "Amy's bicycle",
     description: "[Amy](row-29-column-30)'s bicycle",
-    keywords: ['Embroidered by Irene and Friends 1974-1976']
+    keywords: ['Embroidered by Irene and Friends 1974-1976', 'More info wanted']
   },
   "row-30-column-08": { title: "Brian",
     description: "Brian Robson",
@@ -350,10 +350,10 @@ const squareMetadata = {
   },
   "row-39-column-02": { title: "Alison",
     description: "Alison Goodall. See her [Music](row-40-column-03).",
-    keywords: ['Embroidered by Irene and Friends 1974-1976']
+    keywords: ['Embroidered by Irene and Friends 1974-1976', 'More info wanted']
   },
   "row-39-column-12": { title: "Kim",
-    description: "Kim Allen. Friend of [Eva](row-17-column-20) since 1981! Past partner of [Loz](row-40-column-11).",
+    description: "Kim Allen. Friend of [Eva](row-17-column-20) since 1981! Partner of [Loz](row-40-column-11).",
     keywords: ['Embroidered by Eva 2000']
   },
   "row-39-column-16": { title: "Colin",
@@ -362,10 +362,10 @@ const squareMetadata = {
   },
   "row-40-column-03": {title: "Music of Alison",
     description: "Music of [Alison](row-39-column-02).",
-    keywords: ['Embroidered by Irene and Friends 1974-1976']
+    keywords: ['Embroidered by Irene and Friends 1974-1976', 'More info wanted']
   },
   "row-40-column-11": { title: "Loz",
-    description: "Lorraine Fordham. Long time friend of [Eva](row-17-column-20), and past partner of [Kim](row-39-column-12).",
+    description: "Lorraine Fordham. Long time friend of [Eva](row-17-column-20), and partner of [Kim](row-39-column-12).",
     keywords: ['Embroidered by Eva 2011']
   },
   "row-40-column-14": { title: "Joan",
@@ -390,7 +390,7 @@ const squareMetadata = {
   },
   "row-42-column-05": { title: "Rothes",
     description: "Rothes Goodall.",
-    keywords: ['Embroidered by Irene and Friends 1974-1976']
+    keywords: ['Embroidered by Irene and Friends 1974-1976', 'More info wanted']
   },
   "row-43-column-14": { title: "Stocky",
     description: "Midge Braddock. ",
@@ -410,7 +410,7 @@ const squareMetadata = {
   },
   "row-47-column-08": { title: "Alys",
     description: "Alys",
-    keywords: ['Embroidered by Irene and Friends 1974-1976']
+    keywords: ['Embroidered by Irene and Friends 1974-1976', 'More info wanted']
   },
   "row-47-column-20": { title: "Bill",
     description: "Bill (Duncan) Davies. Husband of [Ann](row-46-column-19). Father of [Sue](row-13-column-21), [Jenny](row-21-column-22), [Rosemary](row-12-column-19), [Hugh](row-10-column-20).",
