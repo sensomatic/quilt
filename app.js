@@ -98,11 +98,84 @@ quiltMap.addEventListener("keydown", (event) => {
 });
 
 const keywords = [...new Set(squares.flatMap((square) => square.keywords))].sort((a, b) => a.localeCompare(b));
+const eraFilter = document.querySelector("#era-filter");
 for (const keyword of keywords) {
   const option = document.createElement("option");
   option.value = keyword;
   keywordSuggestions.append(option);
+  const filterOption = document.createElement("option");
+  filterOption.value = keyword;
+  filterOption.textContent = keyword;
+  eraFilter.append(filterOption);
 }
+
+const listedSquares = squares.filter((square) => Object.hasOwn(squareMetadata, square.id));
+const listBody = document.querySelector("#squares-list-body");
+const squaresMap = document.querySelector("#squares-map");
+const listHeaders = document.querySelectorAll("[data-sort]");
+let sortField = "position";
+let sortDirection = -1;
+
+function squarePosition(square) {
+  return `${String(square.row).padStart(2, "0")}.${String(square.column).padStart(2, "0")}`;
+}
+
+function renderSquaresList() {
+  const visibleSquares = listedSquares.filter((square) => !eraFilter.value || square.keywords.includes(eraFilter.value));
+  visibleSquares.sort((a, b) => {
+    const comparison = sortField === "position"
+      ? a.row + a.column - b.row - b.column || a.row - b.row || a.column - b.column
+      : (sortField === "keywords" ? a.keywords.join(", ") : sortField === "description" ? a.descriptionText : a.hasTitle ? a.title : "")
+        .localeCompare(sortField === "keywords" ? b.keywords.join(", ") : sortField === "description" ? b.descriptionText : b.hasTitle ? b.title : "");
+    return sortDirection * comparison;
+  });
+  listBody.replaceChildren();
+  squaresMap.replaceChildren();
+  for (const square of visibleSquares) {
+    const row = document.createElement("tr");
+    for (const value of [square.hasTitle ? square.title : "", square.descriptionText, square.keywords.join(", ")]) {
+      const cell = document.createElement("td");
+      cell.textContent = value;
+      row.append(cell);
+    }
+    const positionCell = document.createElement("td");
+    const position = document.createElement("button");
+    position.type = "button";
+    position.className = "square-link";
+    position.textContent = squarePosition(square);
+    position.addEventListener("click", () => openSquare(square));
+    positionCell.append(position);
+    row.append(positionCell);
+    listBody.append(row);
+
+    const reference = document.createElement("button");
+    reference.type = "button";
+    reference.className = "map-reference";
+    reference.style.gridRow = square.row;
+    reference.style.gridColumn = square.column;
+    reference.textContent = squarePosition(square);
+    reference.setAttribute("aria-label", `${square.title}, row ${square.row}, column ${square.column}`);
+    reference.addEventListener("click", () => openSquare(square));
+    squaresMap.append(reference);
+  }
+}
+
+for (const header of listHeaders) {
+  header.querySelector("button").addEventListener("click", () => {
+    sortDirection = sortField === header.dataset.sort ? -sortDirection : 1;
+    sortField = header.dataset.sort;
+    for (const item of listHeaders) item.removeAttribute("aria-sort");
+    header.setAttribute("aria-sort", sortDirection === 1 ? "ascending" : "descending");
+    renderSquaresList();
+  });
+}
+eraFilter.addEventListener("change", renderSquaresList);
+document.querySelector("#squares-map-size-toggle").addEventListener("click", (event) => {
+  const enlarged = squaresMap.classList.toggle("enlarged");
+  event.currentTarget.setAttribute("aria-pressed", String(enlarged));
+  event.currentTarget.textContent = enlarged ? "Shrink map" : "Enlarge map";
+});
+renderSquaresList();
 
 function renderGallery() {
   const query = search.value.trim().toLocaleLowerCase();
