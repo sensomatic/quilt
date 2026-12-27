@@ -80,7 +80,7 @@
         </div>
         <div class="squares-map-section">
           <h3>Squares map</h3>
-          <p>Colored dots match the Position cells in the list. Select a dot to open its square.</p>
+          <p>Colored dots match the Position cells in the list. Select a position or dot to preview its square.</p>
           <button id="squares-map-size-toggle" class="map-size-toggle" type="button" aria-pressed="false">Enlarge map</button>
           <div class="map-scroll">
             <div id="squares-map" class="quilt-map squares-map" role="group" aria-label="Positions of squares in the list"></div>
@@ -89,6 +89,11 @@
       </div>
     </section>
   </main>
+
+  <button id="squares-preview" class="squares-preview" type="button" hidden>
+    <img id="squares-preview-image" alt="">
+    <span id="squares-preview-title"></span>
+  </button>
 
   <footer><span>Irene's Quilt</span><span>Made to remember, made to share.</span></footer>
 

@@ -114,8 +114,74 @@ const listColors = new Map(listedSquares.map((square, index) => [square, resultC
 const listBody = document.querySelector("#squares-list-body");
 const squaresMap = document.querySelector("#squares-map");
 const listHeaders = document.querySelectorAll("[data-sort]");
+const squaresPreview = document.querySelector("#squares-preview");
+const squaresPreviewImage = document.querySelector("#squares-preview-image");
+const squaresPreviewTitle = document.querySelector("#squares-preview-title");
+let previewSquare = null;
+let previewAnchor = null;
+let previewTrigger = null;
+let previewPosition = null;
 let sortField = "position";
 let sortDirection = -1;
+
+function positionSquaresPreview() {
+  if (!previewAnchor) return;
+  const anchor = previewAnchor.getBoundingClientRect();
+  const mapViewport = squaresMap.parentElement.getBoundingClientRect();
+  const visible = anchor.bottom > Math.max(0, mapViewport.top) && anchor.top < Math.min(window.innerHeight, mapViewport.bottom)
+    && anchor.right > Math.max(0, mapViewport.left) && anchor.left < Math.min(window.innerWidth, mapViewport.right);
+  squaresPreview.style.visibility = visible ? "visible" : "hidden";
+  if (!visible) return;
+  const width = squaresPreview.offsetWidth;
+  const height = squaresPreview.offsetHeight;
+  const center = anchor.left + anchor.width / 2;
+  const left = Math.max(8, Math.min(center - width / 2, window.innerWidth - width - 8));
+  const below = anchor.top < height + 12;
+  squaresPreview.classList.toggle("below", below);
+  squaresPreview.style.left = `${left}px`;
+  squaresPreview.style.top = `${below ? anchor.bottom + 8 : anchor.top - height - 8}px`;
+  squaresPreview.style.setProperty("--pointer-offset", `${Math.max(8, Math.min(width - 8, center - left))}px`);
+}
+
+function closeSquaresPreview(restoreFocus = false) {
+  if (!previewAnchor) return;
+  previewAnchor.setAttribute("aria-expanded", "false");
+  previewPosition.setAttribute("aria-expanded", "false");
+  squaresPreview.hidden = true;
+  if (restoreFocus && previewTrigger.isConnected) previewTrigger.focus();
+  previewSquare = previewAnchor = previewTrigger = previewPosition = null;
+}
+
+function showSquaresPreview(square, anchor, position, trigger) {
+  closeSquaresPreview();
+  previewSquare = square;
+  previewAnchor = anchor;
+  previewPosition = position;
+  previewTrigger = trigger;
+  anchor.setAttribute("aria-expanded", "true");
+  position.setAttribute("aria-expanded", "true");
+  squaresPreviewImage.src = square.image;
+  squaresPreviewTitle.textContent = square.title;
+  squaresPreview.hidden = false;
+  anchor.scrollIntoView({ block: "center", inline: "center" });
+  positionSquaresPreview();
+  squaresPreview.focus({ preventScroll: true });
+}
+
+squaresPreview.addEventListener("click", () => openSquare(previewSquare));
+document.addEventListener("pointerdown", (event) => {
+  if (previewAnchor && !squaresPreview.contains(event.target) && event.target !== previewAnchor && event.target !== previewPosition) {
+    closeSquaresPreview();
+  }
+});
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && previewAnchor && !dialog.open) {
+    event.preventDefault();
+    closeSquaresPreview(true);
+  }
+});
+document.addEventListener("scroll", positionSquaresPreview, true);
+window.addEventListener("resize", positionSquaresPreview);
 
 function squarePosition(square) {
   return `${String(square.row).padStart(2, "0")}.${String(square.column).padStart(2, "0")}`;
@@ -131,6 +197,7 @@ function contrastingTextColor(color) {
 }
 
 function renderSquaresList() {
+  closeSquaresPreview();
   const visibleSquares = listedSquares.filter((square) => !eraFilter.value || square.keywords.includes(eraFilter.value));
   visibleSquares.sort((a, b) => {
     const comparison = sortField === "position"
@@ -157,7 +224,8 @@ function renderSquaresList() {
     position.type = "button";
     position.className = "square-link";
     position.textContent = squarePosition(square);
-    position.addEventListener("click", () => openSquare(square));
+    position.setAttribute("aria-controls", "squares-preview");
+    position.setAttribute("aria-expanded", "false");
     positionCell.append(position);
     row.append(positionCell);
     listBody.append(row);
@@ -169,7 +237,10 @@ function renderSquaresList() {
     reference.style.gridColumn = square.column;
     reference.style.setProperty("--dot-color", color);
     reference.setAttribute("aria-label", `${square.title}, row ${square.row}, column ${square.column}`);
-    reference.addEventListener("click", () => openSquare(square));
+    reference.setAttribute("aria-controls", "squares-preview");
+    reference.setAttribute("aria-expanded", "false");
+    position.addEventListener("click", () => showSquaresPreview(square, reference, position, position));
+    reference.addEventListener("click", () => showSquaresPreview(square, reference, position, reference));
     squaresMap.append(reference);
   }
 }
@@ -188,6 +259,7 @@ document.querySelector("#squares-map-size-toggle").addEventListener("click", (ev
   const enlarged = squaresMap.classList.toggle("enlarged");
   event.currentTarget.setAttribute("aria-pressed", String(enlarged));
   event.currentTarget.textContent = enlarged ? "Shrink map" : "Enlarge map";
+  positionSquaresPreview();
 });
 renderSquaresList();
 
